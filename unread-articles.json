@@ -1,20 +1,8 @@
 {
-  "date": "2026-11-28",
-  "generated_utc": "2026-11-28T01:38:55Z",
-  "unread_total": 16,
+  "date": "2026-11-29",
+  "generated_utc": "2026-11-29T13:37:45Z",
+  "unread_total": 23,
   "outlets": [
-    {
-      "outlet": "Apartment Therapy",
-      "count": 7,
-      "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 7
-      },
-      "sample_urls": [
-        "https://www.apartmenttherapy.com/anthropologie-terrain-holiday-styling-services-37701694?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/green-brown-white-kitchen-renovation-ba-37701139?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/cocoon-blanket-review-37563248?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
-      ]
-    },
     {
       "outlet": "Wall Street Journal",
       "count": 7,
@@ -22,29 +10,76 @@
         "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 7
       },
       "sample_urls": [
-        "https://www.wsj.com/lifestyle/k-shaped-culture-mcdonalds-2789b5d8?mod=rss_style",
-        "https://www.wsj.com/finance/banking/jpmorgan-plans-a-private-club-for-well-heeled-clients-in-a-1930s-branch-c609a03c?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/real-estate/luxury-homes/house-of-the-month-november-2026-0dc0a74e?mod=LatestNewsRealEstate"
+        "https://www.wsj.com/economy/aging-alone-advice-seniors-c8f2c751?mod=rss_lifestyle",
+        "https://www.wsj.com/business/a-young-professionals-guide-to-getting-on-the-credit-card-points-ladder-95161d57?mod=rss_lifestyle",
+        "https://www.wsj.com/lifestyle/careers/smartglasses-workplace-privacy-legal-risks-b016c402?mod=rss_lifestyle"
+      ]
+    },
+    {
+      "outlet": "Apartment Therapy",
+      "count": 6,
+      "reasons": {
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 6
+      },
+      "sample_urls": [
+        "https://www.apartmenttherapy.com/green-vintage-artwork-bathroom-ba-37701144?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/jennie-garth-qvc-collection-holiday-decor-37702003?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/ikea-jattebo-sofa-in-house-tours-37699911?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+      ]
+    },
+    {
+      "outlet": "Real Simple",
+      "count": 3,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 3
+      },
+      "sample_urls": [
+        "https://www.realsimple.com/retro-holiday-decor-ideas-12247846",
+        "https://www.realsimple.com/how-to-decorate-a-christmas-tree-like-a-pro-12247847",
+        "https://www.realsimple.com/christmas-cactus-care-guide-12247845"
       ]
     },
     {
       "outlet": "New York Times",
-      "count": 1,
+      "count": 3,
       "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 1
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 3
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/11/27/realestate/homes-for-sale-vancouver.html"
+        "https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html",
+        "https://www.nytimes.com/2026/11/27/realestate/homes-for-sale-vancouver.html",
+        "https://www.nytimes.com/2026/11/28/realestate/condos-insurance-plumbing-leaks.html"
       ]
     },
     {
-      "outlet": "Luxe Magazine",
-      "count": 1,
+      "outlet": "The Spruce",
+      "count": 2,
       "reasons": {
-        "ValueError: article body extraction collapsed: 174 chars of 2938 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
+        "HTTP 403 - Cloudflare bot wall": 2
       },
       "sample_urls": [
-        "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
+        "https://www.thespruce.com/dated-home-decor-to-replace-12253495",
+        "https://www.thespruce.com/when-should-you-wash-a-dishcloth-12253497"
+      ]
+    },
+    {
+      "outlet": "Better Homes & Gardens",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 1
+      },
+      "sample_urls": [
+        "https://www.bhg.com/tiny-house-ideas-12194468"
+      ]
+    },
+    {
+      "outlet": "Southern Living",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 1
+      },
+      "sample_urls": [
+        "https://www.southernliving.com/how-to-remove-scratches-stainless-steel-12284520"
       ]
     }
   ]
