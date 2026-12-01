@@ -1,30 +1,30 @@
 {
-  "date": "2026-11-30",
-  "generated_utc": "2026-11-30T15:49:12Z",
-  "unread_total": 20,
+  "date": "2026-12-01",
+  "generated_utc": "2026-12-01T08:51:39Z",
+  "unread_total": 26,
   "outlets": [
     {
-      "outlet": "Apartment Therapy",
-      "count": 8,
+      "outlet": "Wall Street Journal",
+      "count": 12,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 8
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 12
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/green-vintage-artwork-bathroom-ba-37701144?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/ashley-furniture-modmax-modular-sectional-review-37698873?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/white-brass-kitchen-ba-37701154?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/us-news/im-not-stopping-louisianas-governor-goes-all-in-on-data-centers-95a60a16?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/us-news/law/allulose-zero-sugar-lawsuit-costco-chobani-f935a2ae?mod=rss_lifestyle"
       ]
     },
     {
-      "outlet": "Wall Street Journal",
-      "count": 7,
+      "outlet": "Apartment Therapy",
+      "count": 6,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 7
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 6
       },
       "sample_urls": [
-        "https://www.wsj.com/style/john-turturro-pickpocket-new-york-1a3cdafe?mod=rss_style",
-        "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09?mod=rss_style",
-        "https://www.wsj.com/lifestyle/beer-cocktails-wine-liquor-bars-ad262e5e?mod=rss_lifestyle"
+        "https://www.apartmenttherapy.com/brown-apartment-bedroom-makeover-budget-ba-37701159?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/stores-like-west-elm-37335388?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/1930s-la-apartment-with-vintage-tile-37697357?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
@@ -40,6 +40,17 @@
       ]
     },
     {
+      "outlet": "Cubby",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 2
+      },
+      "sample_urls": [
+        "https://www.cubbyathome.com/best-places-to-buy-nursery-rugs-80052359?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.cubbyathome.com/ikea-forsa-work-lamp-80052524?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+      ]
+    },
+    {
       "outlet": "Luxe Magazine",
       "count": 1,
       "reasons": {
@@ -50,13 +61,23 @@
       ]
     },
     {
-      "outlet": "The Spruce",
+      "outlet": "Better Homes & Gardens",
       "count": 1,
       "reasons": {
         "HTTP 403 - Cloudflare bot wall": 1
       },
       "sample_urls": [
-        "https://www.thespruce.com/best-dishwasher-cycle-for-clean-dishes-12253511"
+        "https://www.bhg.com/how-to-clean-outside-windows-you-cant-reach-8581697"
+      ]
+    },
+    {
+      "outlet": "Southern Living",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 1
+      },
+      "sample_urls": [
+        "https://www.southernliving.com/how-to-wash-comforter-12290655"
       ]
     }
   ]

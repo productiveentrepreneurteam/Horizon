@@ -1,20 +1,19 @@
 {
-  "date": "2026-11-30",
-  "generated_utc": "2026-11-30T15:49:12Z",
+  "date": "2026-12-01",
+  "generated_utc": "2026-12-01T08:51:39Z",
   "keep_days": 31,
-  "count": 35,
+  "count": 32,
   "finds": [
     {
       "designers": [
-        "Danielle Domingues",
-        "Sophia deDomenico"
+        "Sarah Cole"
       ],
-      "title": "7 Tricks to Make Narrow Hallways Feel Bigger and More Inviting",
-      "url": "https://www.bhg.com/narrow-hallway-ideas-11979567",
-      "outlet": "Better Homes & Gardens",
-      "published": "2026-11-29",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30"
+      "title": "\"Neo Deco\" Is the Glamorous Home Trend Designers Expect to See Everywhere Next Year",
+      "url": "https://www.housebeautiful.com/design-inspiration/a74565056/neo-deco-design-trend/",
+      "outlet": "House Beautiful",
+      "published": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-01"
     },
     {
       "designers": [
@@ -61,19 +60,6 @@
       "title": "7 Small Living Room Tricks Designers Rely On for a More Spacious, Stylish Home",
       "url": "https://www.realsimple.com/small-living-room-tricks-for-more-style-and-space-12247840",
       "outlet": "Real Simple",
-      "published": "2026-11-27",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
-    },
-    {
-      "designers": [
-        "Danielle Domingues",
-        "Peggy Haddad",
-        "Thecla Glueck"
-      ],
-      "title": "Your Grandparents' Christmas Tableware Is Making a Comeback – These Are the Vintage Pieces Worth Hunting Down",
-      "url": "https://www.homesandgardens.com/decor/seasonal/vintage-christmas-tableware-making-a-comeback",
-      "outlet": "Homes & Gardens",
       "published": "2026-11-27",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-28"
@@ -381,28 +367,6 @@
       "outlet": "Homes & Gardens",
       "published": "2026-10-31",
       "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31"
-    },
-    {
-      "designers": [
-        "Lauren Saab"
-      ],
-      "title": "7 Bedroom Items Interior Designers Say You Should Never Buy New",
-      "url": "https://www.southernliving.com/bedroom-staples-thrift-12195865",
-      "outlet": "Southern Living",
-      "published": "2026-10-30",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30"
-    },
-    {
-      "designers": [
-        "Yvonne Harty"
-      ],
-      "title": "These Are the 13 Home Features Designers Wouldn’t Put In Their Own Spaces",
-      "url": "https://www.housebeautiful.com/design-inspiration/a74283965/home-design-scams-trends/",
-      "outlet": "House Beautiful",
-      "published": "2026-10-30",
-      "first_seen": "2026-10-30",
       "last_seen": "2026-10-31"
     }
   ]
