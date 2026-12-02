@@ -1,9 +1,68 @@
 {
-  "date": "2026-12-01",
-  "generated_utc": "2026-12-01T08:51:39Z",
+  "date": "2026-12-02",
+  "generated_utc": "2026-12-02T15:23:19Z",
   "keep_days": 31,
-  "count": 32,
+  "count": 36,
   "finds": [
+    {
+      "designers": [
+        "Amy Vroom"
+      ],
+      "title": "This Is the Very Best Kitchen Backsplash Inspiration You Need If You’re Planning to Renovate Your Space Next Year",
+      "url": "https://www.livingetc.com/ideas/kitchen-backsplash-ideas",
+      "outlet": "Livingetc",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "designers": [
+        "Reanna Channer"
+      ],
+      "title": "This Is the Best Way to Get More Natural Light in Your Home as Days Get Shorter, According to Designers",
+      "url": "https://www.thespruce.com/how-to-increase-natural-light-in-home-12258197",
+      "outlet": "The Spruce",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "designers": [
+        "Amy Kartheiser"
+      ],
+      "title": "The 9 Best Blackout Shades to Keep Your Room Dark, According to Testing",
+      "url": "https://www.bhg.com/best-blackout-shades-7112286",
+      "outlet": "Better Homes & Gardens",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "designers": [
+        "Courtney B Smith",
+        "Diane Luna",
+        "Kira Young",
+        "Sophia deDomenico",
+        "Thecla Glueck"
+      ],
+      "title": "The Common Holiday Decorating Mistakes Designers Want You to Avoid",
+      "url": "https://sunset.com/home-garden/design/holiday-decorating-mistakes",
+      "outlet": "Sunset",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "designers": [
+        "Amy Peltier"
+      ],
+      "title": "21 designer-curated gifts for the client who loves a fresh take on tradition",
+      "url": "https://businessofhome.com/articles/21-designer-curated-gifts-for-the-client-who-loves-a-fresh-take-on-tradition.html",
+      "outlet": "Business of Home",
+      "published": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-02"
+    },
     {
       "designers": [
         "Sarah Cole"
@@ -357,17 +416,6 @@
       "published": "2026-11-02",
       "first_seen": "2026-11-02",
       "last_seen": "2026-11-03"
-    },
-    {
-      "designers": [
-        "Lauren Saab"
-      ],
-      "title": "7 Designer Tips for Pulling Off Bold Colors Without Overwhelming Your Home",
-      "url": "https://www.homesandgardens.com/decor/how-to-use-bold-colors-without-overwhelming-a-room",
-      "outlet": "Homes & Gardens",
-      "published": "2026-10-31",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31"
     }
   ]
 }

@@ -1,16 +1,56 @@
 {
-  "date": "2026-12-01",
-  "generated_utc": "2026-12-01T08:51:39Z",
-  "count": 1,
+  "date": "2026-12-02",
+  "generated_utc": "2026-12-02T15:23:19Z",
+  "count": 5,
   "finds": [
     {
       "designers": [
-        "Sarah Cole"
+        "Reanna Channer"
       ],
-      "title": "\"Neo Deco\" Is the Glamorous Home Trend Designers Expect to See Everywhere Next Year",
-      "url": "https://www.housebeautiful.com/design-inspiration/a74565056/neo-deco-design-trend/",
-      "outlet": "House Beautiful",
-      "published": "2026-11-30"
+      "title": "This Is the Best Way to Get More Natural Light in Your Home as Days Get Shorter, According to Designers",
+      "url": "https://www.thespruce.com/how-to-increase-natural-light-in-home-12258197",
+      "outlet": "The Spruce",
+      "published": "2026-12-01"
+    },
+    {
+      "designers": [
+        "Amy Kartheiser"
+      ],
+      "title": "The 9 Best Blackout Shades to Keep Your Room Dark, According to Testing",
+      "url": "https://www.bhg.com/best-blackout-shades-7112286",
+      "outlet": "Better Homes & Gardens",
+      "published": "2026-12-01"
+    },
+    {
+      "designers": [
+        "Amy Vroom"
+      ],
+      "title": "This Is the Very Best Kitchen Backsplash Inspiration You Need If You’re Planning to Renovate Your Space Next Year",
+      "url": "https://www.livingetc.com/ideas/kitchen-backsplash-ideas",
+      "outlet": "Livingetc",
+      "published": "2026-12-02"
+    },
+    {
+      "designers": [
+        "Sophia deDomenico",
+        "Courtney B Smith",
+        "Thecla Glueck",
+        "Diane Luna",
+        "Kira Young"
+      ],
+      "title": "The Common Holiday Decorating Mistakes Designers Want You to Avoid",
+      "url": "https://sunset.com/home-garden/design/holiday-decorating-mistakes",
+      "outlet": "Sunset",
+      "published": "2026-12-01"
+    },
+    {
+      "designers": [
+        "Amy Peltier"
+      ],
+      "title": "21 designer-curated gifts for the client who loves a fresh take on tradition",
+      "url": "https://businessofhome.com/articles/21-designer-curated-gifts-for-the-client-who-loves-a-fresh-take-on-tradition.html",
+      "outlet": "Business of Home",
+      "published": "2026-12-01"
     }
   ]
 }

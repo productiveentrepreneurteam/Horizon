@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-01",
-  "generated_utc": "2026-12-01T08:51:39Z",
+  "date": "2026-12-02",
+  "generated_utc": "2026-12-02T15:23:19Z",
   "unread_total": 26,
   "outlets": [
     {
       "outlet": "Wall Street Journal",
-      "count": 12,
+      "count": 10,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 12
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 10
       },
       "sample_urls": [
-        "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/us-news/im-not-stopping-louisianas-governor-goes-all-in-on-data-centers-95a60a16?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/us-news/law/allulose-zero-sugar-lawsuit-costco-chobani-f935a2ae?mod=rss_lifestyle"
+        "https://www.wsj.com/lifestyle/travel/a-5-christmas-tree-comes-with-a-catch-you-have-to-find-it-yourself-2131af49?mod=rss_lifestyle",
+        "https://www.wsj.com/real-estate/apartment-owners-grapple-with-negative-leverage-c3ade1ec?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/lifestyle/how-to-pay-for-college-sell-ad-space-on-the-walls-of-your-familys-home-260dca0a?mod=rss_lifestyle"
       ]
     },
     {
       "outlet": "Apartment Therapy",
-      "count": 6,
+      "count": 9,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 6
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 9
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/brown-apartment-bedroom-makeover-budget-ba-37701159?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/stores-like-west-elm-37335388?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/1930s-la-apartment-with-vintage-tile-37697357?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.apartmenttherapy.com/every-pantone-color-of-the-year-264640?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/green-contact-paper-bathroom-makeover-37702714?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/sister-parish-inspired-canopy-bed-makeover-37692167?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
@@ -34,40 +34,20 @@
         "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 3
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html",
-        "https://www.nytimes.com/2026/11/30/realestate/in-brooklyn-the-brownstone-boys-take-on-an-indian-adaptation.html",
-        "https://www.nytimes.com/2026/11/30/realestate/a-manhattan-love-story-in-search-of-an-apartment.html"
+        "https://www.nytimes.com/2026/12/02/realestate/which-725000-home-would-you-pick.html",
+        "https://www.nytimes.com/2026/12/02/realestate/for-sale-a-1769-observatory-commissioned-by-king-george-iii.html",
+        "https://www.nytimes.com/2026/12/01/realestate/best-real-estate-listings-2026.html"
       ]
     },
     {
-      "outlet": "Cubby",
+      "outlet": "Real Simple",
       "count": 2,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 2
+        "HTTP 403 - Cloudflare bot wall": 2
       },
       "sample_urls": [
-        "https://www.cubbyathome.com/best-places-to-buy-nursery-rugs-80052359?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.cubbyathome.com/ikea-forsa-work-lamp-80052524?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
-      ]
-    },
-    {
-      "outlet": "Luxe Magazine",
-      "count": 1,
-      "reasons": {
-        "ValueError: article body extraction collapsed: 174 chars of 2849 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
-      },
-      "sample_urls": [
-        "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
-      ]
-    },
-    {
-      "outlet": "Better Homes & Gardens",
-      "count": 1,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 1
-      },
-      "sample_urls": [
-        "https://www.bhg.com/how-to-clean-outside-windows-you-cant-reach-8581697"
+        "https://www.realsimple.com/decorate-small-homes-for-holidays-12260720",
+        "https://www.realsimple.com/how-to-launder-towels-so-they-last-longer-12260718"
       ]
     },
     {
@@ -77,7 +57,17 @@
         "HTTP 403 - Cloudflare bot wall": 1
       },
       "sample_urls": [
-        "https://www.southernliving.com/how-to-wash-comforter-12290655"
+        "https://www.southernliving.com/how-to-keep-home-thermostat-12286146"
+      ]
+    },
+    {
+      "outlet": "Luxe Magazine",
+      "count": 1,
+      "reasons": {
+        "ValueError: article body extraction collapsed: 174 chars of 2932 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
+      },
+      "sample_urls": [
+        "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
       ]
     }
   ]
