@@ -1,30 +1,42 @@
 {
-  "date": "2026-12-02",
-  "generated_utc": "2026-12-02T15:23:19Z",
-  "unread_total": 26,
+  "date": "2026-12-03",
+  "generated_utc": "2026-12-03T04:11:48Z",
+  "unread_total": 27,
   "outlets": [
     {
       "outlet": "Wall Street Journal",
-      "count": 10,
+      "count": 11,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 10
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 11
       },
       "sample_urls": [
-        "https://www.wsj.com/lifestyle/travel/a-5-christmas-tree-comes-with-a-catch-you-have-to-find-it-yourself-2131af49?mod=rss_lifestyle",
-        "https://www.wsj.com/real-estate/apartment-owners-grapple-with-negative-leverage-c3ade1ec?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/lifestyle/how-to-pay-for-college-sell-ad-space-on-the-walls-of-your-familys-home-260dca0a?mod=rss_lifestyle"
+        "https://www.wsj.com/real-estate/luxury-homes/aspen-red-mountain-home-35542c05?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/us-news/silicon-valley-suburb-bows-to-californias-housing-push-d98e57fc?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/real-estate/luxury-homes/joel-glazer-palm-beach-home-d58902fb?mod=LatestNewsRealEstate"
       ]
     },
     {
       "outlet": "Apartment Therapy",
-      "count": 9,
+      "count": 7,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 9
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 7
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/every-pantone-color-of-the-year-264640?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/green-contact-paper-bathroom-makeover-37702714?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/sister-parish-inspired-canopy-bed-makeover-37692167?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.apartmenttherapy.com/kate-appiah-laundry-room-into-a-coffee-bar-37702727?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/best-gifts-to-buy-for-yourself-2026-37699409?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/simplisafe-video-doorbell-series-2-review-37699261?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+      ]
+    },
+    {
+      "outlet": "Kitchen Bath Design",
+      "count": 4,
+      "reasons": {
+        "HTTP 520 - HTTP 520": 4
+      },
+      "sample_urls": [
+        "https://www.kitchenbathdesign.com/ideal-cabinetry-ends-operations/",
+        "https://www.kitchenbathdesign.com/sub-zero-wolf-cove-honor-design-contest-winners/",
+        "https://www.kitchenbathdesign.com/2027-board-of-directors-elected-by-nkba/"
       ]
     },
     {
@@ -34,37 +46,26 @@
         "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 3
       },
       "sample_urls": [
+        "https://www.nytimes.com/2026/11/30/realestate/in-brooklyn-the-brownstone-boys-take-on-an-indian-adaptation.html",
         "https://www.nytimes.com/2026/12/02/realestate/which-725000-home-would-you-pick.html",
-        "https://www.nytimes.com/2026/12/02/realestate/for-sale-a-1769-observatory-commissioned-by-king-george-iii.html",
-        "https://www.nytimes.com/2026/12/01/realestate/best-real-estate-listings-2026.html"
+        "https://www.nytimes.com/2026/12/02/realestate/for-sale-a-1769-observatory-commissioned-by-king-george-iii.html"
       ]
     },
     {
-      "outlet": "Real Simple",
-      "count": 2,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 2
-      },
-      "sample_urls": [
-        "https://www.realsimple.com/decorate-small-homes-for-holidays-12260720",
-        "https://www.realsimple.com/how-to-launder-towels-so-they-last-longer-12260718"
-      ]
-    },
-    {
-      "outlet": "Southern Living",
+      "outlet": "Cubby",
       "count": 1,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 1
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
       },
       "sample_urls": [
-        "https://www.southernliving.com/how-to-keep-home-thermostat-12286146"
+        "https://www.cubbyathome.com/the-best-toys-for-4-year-olds-80018733?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
       "outlet": "Luxe Magazine",
       "count": 1,
       "reasons": {
-        "ValueError: article body extraction collapsed: 174 chars of 2932 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
+        "ValueError: article body extraction collapsed: 174 chars of 2948 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
       },
       "sample_urls": [
         "https://luxesource.com/gold-list/kristen-ekeland-interiors/"

@@ -1,25 +1,16 @@
 {
-  "date": "2026-12-02",
-  "generated_utc": "2026-12-02T15:23:19Z",
-  "count": 5,
+  "date": "2026-12-03",
+  "generated_utc": "2026-12-03T04:11:48Z",
+  "count": 4,
   "finds": [
     {
       "designers": [
-        "Reanna Channer"
+        "Sophia deDomenico"
       ],
-      "title": "This Is the Best Way to Get More Natural Light in Your Home as Days Get Shorter, According to Designers",
-      "url": "https://www.thespruce.com/how-to-increase-natural-light-in-home-12258197",
-      "outlet": "The Spruce",
-      "published": "2026-12-01"
-    },
-    {
-      "designers": [
-        "Amy Kartheiser"
-      ],
-      "title": "The 9 Best Blackout Shades to Keep Your Room Dark, According to Testing",
-      "url": "https://www.bhg.com/best-blackout-shades-7112286",
-      "outlet": "Better Homes & Gardens",
-      "published": "2026-12-01"
+      "title": "Designers Say These Once-Popular Home Trends Won’t Make It to 2027",
+      "url": "https://www.goodhousekeeping.com/home/decorating-ideas/a74589180/outdated-home-trends-2027/",
+      "outlet": "Good Housekeeping",
+      "published": "2026-12-02"
     },
     {
       "designers": [
@@ -32,25 +23,21 @@
     },
     {
       "designers": [
-        "Sophia deDomenico",
-        "Courtney B Smith",
-        "Thecla Glueck",
-        "Diane Luna",
-        "Kira Young"
+        "Peggy Haddad"
       ],
-      "title": "The Common Holiday Decorating Mistakes Designers Want You to Avoid",
-      "url": "https://sunset.com/home-garden/design/holiday-decorating-mistakes",
-      "outlet": "Sunset",
-      "published": "2026-12-01"
+      "title": "8 Ways to Decorate a Small Space for the Holidays Without Overwhelming It",
+      "url": "https://www.realsimple.com/decorate-small-homes-for-holidays-12260720",
+      "outlet": "Real Simple",
+      "published": "2026-12-02"
     },
     {
       "designers": [
-        "Amy Peltier"
+        "Marcia Bryan"
       ],
-      "title": "21 designer-curated gifts for the client who loves a fresh take on tradition",
-      "url": "https://businessofhome.com/articles/21-designer-curated-gifts-for-the-client-who-loves-a-fresh-take-on-tradition.html",
-      "outlet": "Business of Home",
-      "published": "2026-12-01"
+      "title": "Kitchen Drowning in Clutter? Here's How to Hide It, According to Designers",
+      "url": "https://dengarden.com/design/how-to-hide-kitchen-clutter",
+      "outlet": "Dengarden",
+      "published": "2026-12-02"
     }
   ]
 }

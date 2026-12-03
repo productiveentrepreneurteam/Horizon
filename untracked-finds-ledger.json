@@ -1,9 +1,20 @@
 {
-  "date": "2026-12-02",
-  "generated_utc": "2026-12-02T15:23:19Z",
+  "date": "2026-12-03",
+  "generated_utc": "2026-12-03T04:11:48Z",
   "keep_days": 31,
-  "count": 36,
+  "count": 39,
   "finds": [
+    {
+      "designers": [
+        "Peggy Haddad"
+      ],
+      "title": "8 Ways to Decorate a Small Space for the Holidays Without Overwhelming It",
+      "url": "https://www.realsimple.com/decorate-small-homes-for-holidays-12260720",
+      "outlet": "Real Simple",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-03"
+    },
     {
       "designers": [
         "Amy Vroom"
@@ -13,7 +24,29 @@
       "outlet": "Livingetc",
       "published": "2026-12-02",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
+    },
+    {
+      "designers": [
+        "Sophia deDomenico"
+      ],
+      "title": "Designers Say These Once-Popular Home Trends Won’t Make It to 2027",
+      "url": "https://www.goodhousekeeping.com/home/decorating-ideas/a74589180/outdated-home-trends-2027/",
+      "outlet": "Good Housekeeping",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "designers": [
+        "Marcia Bryan"
+      ],
+      "title": "Kitchen Drowning in Clutter? Here's How to Hide It, According to Designers",
+      "url": "https://dengarden.com/design/how-to-hide-kitchen-clutter",
+      "outlet": "Dengarden",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-03"
     },
     {
       "designers": [
