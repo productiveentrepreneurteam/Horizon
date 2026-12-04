@@ -1,43 +1,35 @@
 {
-  "date": "2026-12-03",
-  "generated_utc": "2026-12-03T04:11:48Z",
-  "count": 4,
+  "date": "2026-12-04",
+  "generated_utc": "2026-12-04T05:38:21Z",
+  "count": 3,
   "finds": [
     {
       "designers": [
-        "Sophia deDomenico"
+        "Julie Beuerlein"
       ],
-      "title": "Designers Say These Once-Popular Home Trends Won’t Make It to 2027",
-      "url": "https://www.goodhousekeeping.com/home/decorating-ideas/a74589180/outdated-home-trends-2027/",
-      "outlet": "Good Housekeeping",
-      "published": "2026-12-02"
+      "title": "6 Furniture Pieces Designers Always Buy at Thrift Stores, Even When Designing High-End Homes for Clients",
+      "url": "https://www.thespruce.com/furniture-designers-always-buy-at-thrift-stores-12258238",
+      "outlet": "The Spruce",
+      "published": "2026-12-04"
     },
     {
       "designers": [
-        "Amy Vroom"
+        "TIEK BYDAY"
       ],
-      "title": "This Is the Very Best Kitchen Backsplash Inspiration You Need If You’re Planning to Renovate Your Space Next Year",
-      "url": "https://www.livingetc.com/ideas/kitchen-backsplash-ideas",
-      "outlet": "Livingetc",
-      "published": "2026-12-02"
+      "title": "I Shop Home Products for a Living, and I've Noticed Every Beautiful Kitchen Has This One Item",
+      "url": "https://www.housebeautiful.com/shopping/home-accessories/a74602107/ophelia-gold-salt-and-pepper-mills-trend/",
+      "outlet": "House Beautiful",
+      "published": "2026-12-03"
     },
     {
       "designers": [
-        "Peggy Haddad"
+        "Peggy Haddad",
+        "Lauren Saab"
       ],
-      "title": "8 Ways to Decorate a Small Space for the Holidays Without Overwhelming It",
-      "url": "https://www.realsimple.com/decorate-small-homes-for-holidays-12260720",
-      "outlet": "Real Simple",
-      "published": "2026-12-02"
-    },
-    {
-      "designers": [
-        "Marcia Bryan"
-      ],
-      "title": "Kitchen Drowning in Clutter? Here's How to Hide It, According to Designers",
-      "url": "https://dengarden.com/design/how-to-hide-kitchen-clutter",
+      "title": "Want a Welcoming Kitchen? These Warm Design Details Are Key",
+      "url": "https://dengarden.com/design/how-to-create-a-welcoming-kitchen",
       "outlet": "Dengarden",
-      "published": "2026-12-02"
+      "published": "2026-12-03"
     }
   ]
 }

@@ -1,42 +1,54 @@
 {
-  "date": "2026-12-03",
-  "generated_utc": "2026-12-03T04:11:48Z",
-  "unread_total": 27,
+  "date": "2026-12-04",
+  "generated_utc": "2026-12-04T05:38:21Z",
+  "unread_total": 33,
   "outlets": [
     {
       "outlet": "Wall Street Journal",
-      "count": 11,
+      "count": 10,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 11
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 10
       },
       "sample_urls": [
-        "https://www.wsj.com/real-estate/luxury-homes/aspen-red-mountain-home-35542c05?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/us-news/silicon-valley-suburb-bows-to-californias-housing-push-d98e57fc?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/real-estate/luxury-homes/joel-glazer-palm-beach-home-d58902fb?mod=LatestNewsRealEstate"
+        "https://www.wsj.com/style/fashion/paris-hilton-hotel-company-human-in-kind-edf29796?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/real-estate/luxury-homes/san-francisco-bidding-wars-e53ba0c4?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/opinion/antisemitism-moves-to-thailand-02f39079?mod=rss_lifestyle"
       ]
     },
     {
       "outlet": "Apartment Therapy",
-      "count": 7,
+      "count": 9,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 7
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 9
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/kate-appiah-laundry-room-into-a-coffee-bar-37702727?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/best-gifts-to-buy-for-yourself-2026-37699409?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/simplisafe-video-doorbell-series-2-review-37699261?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.apartmenttherapy.com/designer-living-room-layout-fixes-37697538?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/designers-survey-2027-state-of-home-design-37702685?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/temporary-red-marble-kitchen-makeover-37702742?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
-      "outlet": "Kitchen Bath Design",
+      "outlet": "Real Simple",
       "count": 4,
       "reasons": {
-        "HTTP 520 - HTTP 520": 4
+        "HTTP 403 - Cloudflare bot wall": 4
       },
       "sample_urls": [
-        "https://www.kitchenbathdesign.com/ideal-cabinetry-ends-operations/",
-        "https://www.kitchenbathdesign.com/sub-zero-wolf-cove-honor-design-contest-winners/",
-        "https://www.kitchenbathdesign.com/2027-board-of-directors-elected-by-nkba/"
+        "https://www.realsimple.com/home-organizing/organizing/organizing-bedroom/best-air-mattress",
+        "https://www.realsimple.com/home-organizing/best-mattress-toppers",
+        "https://www.realsimple.com/ways-to-make-your-home-smell-like-christmas-12260733"
+      ]
+    },
+    {
+      "outlet": "The Spruce",
+      "count": 3,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 3
+      },
+      "sample_urls": [
+        "https://www.thespruce.com/outdated-bedding-colors-12258220",
+        "https://www.thespruce.com/what-is-the-best-thermostat-setting-for-winter-12258231",
+        "https://www.thespruce.com/how-to-reuse-old-t-shirts-12258234"
       ]
     },
     {
@@ -46,9 +58,19 @@
         "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 3
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/11/30/realestate/in-brooklyn-the-brownstone-boys-take-on-an-indian-adaptation.html",
-        "https://www.nytimes.com/2026/12/02/realestate/which-725000-home-would-you-pick.html",
-        "https://www.nytimes.com/2026/12/02/realestate/for-sale-a-1769-observatory-commissioned-by-king-george-iii.html"
+        "https://www.nytimes.com/2026/12/03/realestate/housing-market-near-nyc.html",
+        "https://www.nytimes.com/2026/12/03/realestate/housing-market-nyc.html",
+        "https://www.nytimes.com/2026/12/03/realestate/best-snowbird-cities.html"
+      ]
+    },
+    {
+      "outlet": "Better Homes & Gardens",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 1
+      },
+      "sample_urls": [
+        "https://www.bhg.com/homekeeping/laundry-linens/linens/best-bath-towels/"
       ]
     },
     {
@@ -58,7 +80,7 @@
         "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
       },
       "sample_urls": [
-        "https://www.cubbyathome.com/the-best-toys-for-4-year-olds-80018733?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.cubbyathome.com/best-toys-for-2-year-olds-80017628?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
@@ -69,6 +91,16 @@
       },
       "sample_urls": [
         "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
+      ]
+    },
+    {
+      "outlet": "Southern Living",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 1
+      },
+      "sample_urls": [
+        "https://www.southernliving.com/how-to-make-white-socks-look-new-12287793"
       ]
     }
   ]
