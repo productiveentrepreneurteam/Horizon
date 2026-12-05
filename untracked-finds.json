@@ -1,35 +1,16 @@
 {
-  "date": "2026-12-04",
-  "generated_utc": "2026-12-04T05:38:21Z",
-  "count": 3,
+  "date": "2026-12-05",
+  "generated_utc": "2026-12-05T01:15:40Z",
+  "count": 1,
   "finds": [
     {
       "designers": [
-        "Julie Beuerlein"
+        "Darci Hether"
       ],
-      "title": "6 Furniture Pieces Designers Always Buy at Thrift Stores, Even When Designing High-End Homes for Clients",
-      "url": "https://www.thespruce.com/furniture-designers-always-buy-at-thrift-stores-12258238",
-      "outlet": "The Spruce",
+      "title": "How to Design a Tech-Free Living Room That Puts Connection and Comfort First",
+      "url": "https://www.homesandgardens.com/decor/living-rooms/how-to-design-a-tech-free-living-room",
+      "outlet": "Homes & Gardens",
       "published": "2026-12-04"
-    },
-    {
-      "designers": [
-        "TIEK BYDAY"
-      ],
-      "title": "I Shop Home Products for a Living, and I've Noticed Every Beautiful Kitchen Has This One Item",
-      "url": "https://www.housebeautiful.com/shopping/home-accessories/a74602107/ophelia-gold-salt-and-pepper-mills-trend/",
-      "outlet": "House Beautiful",
-      "published": "2026-12-03"
-    },
-    {
-      "designers": [
-        "Peggy Haddad",
-        "Lauren Saab"
-      ],
-      "title": "Want a Welcoming Kitchen? These Warm Design Details Are Key",
-      "url": "https://dengarden.com/design/how-to-create-a-welcoming-kitchen",
-      "outlet": "Dengarden",
-      "published": "2026-12-03"
     }
   ]
 }

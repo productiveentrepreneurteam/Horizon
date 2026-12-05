@@ -1,76 +1,53 @@
 {
-  "date": "2026-12-04",
-  "generated_utc": "2026-12-04T05:38:21Z",
-  "unread_total": 33,
+  "date": "2026-12-05",
+  "generated_utc": "2026-12-05T01:15:40Z",
+  "unread_total": 30,
   "outlets": [
     {
       "outlet": "Wall Street Journal",
-      "count": 10,
+      "count": 12,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 10
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 12
       },
       "sample_urls": [
-        "https://www.wsj.com/style/fashion/paris-hilton-hotel-company-human-in-kind-edf29796?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/real-estate/luxury-homes/san-francisco-bidding-wars-e53ba0c4?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/opinion/antisemitism-moves-to-thailand-02f39079?mod=rss_lifestyle"
+        "https://www.wsj.com/lifestyle/careers/the-business-coaches-who-help-startups-go-bust-with-dignity-e039f335?mod=rss_lifestyle",
+        "https://www.wsj.com/real-estate/luxury-homes/james-bond-mansion-delray-beach-fl-17d631e7?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/real-estate/luxury-homes/san-francisco-home-sellers-are-winning-big-by-pricing-low-eb8e6f90?mod=LatestNewsRealEstate"
       ]
     },
     {
       "outlet": "Apartment Therapy",
-      "count": 9,
+      "count": 11,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 9
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 11
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/designer-living-room-layout-fixes-37697538?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/designers-survey-2027-state-of-home-design-37702685?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/temporary-red-marble-kitchen-makeover-37702742?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.apartmenttherapy.com/retro-conversation-pit-redo-500-dollars-37703018?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/piecework-throw-pillow-collection-37703039?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/twopages-alvin-motorized-shades-review-37703356?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
-      "outlet": "Real Simple",
-      "count": 4,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 4
-      },
-      "sample_urls": [
-        "https://www.realsimple.com/home-organizing/organizing/organizing-bedroom/best-air-mattress",
-        "https://www.realsimple.com/home-organizing/best-mattress-toppers",
-        "https://www.realsimple.com/ways-to-make-your-home-smell-like-christmas-12260733"
-      ]
-    },
-    {
-      "outlet": "The Spruce",
+      "outlet": "Kitchen Bath Design",
       "count": 3,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 3
+        "HTTP 520 - HTTP 520": 3
       },
       "sample_urls": [
-        "https://www.thespruce.com/outdated-bedding-colors-12258220",
-        "https://www.thespruce.com/what-is-the-best-thermostat-setting-for-winter-12258231",
-        "https://www.thespruce.com/how-to-reuse-old-t-shirts-12258234"
+        "https://www.kitchenbathdesign.com/increase-reported-by-remodelers-in-construction-of-adus/",
+        "https://www.kitchenbathdesign.com/survey-points-to-need-for-building-trades-education/",
+        "https://www.kitchenbathdesign.com/delays-accepted-part-of-home-remodels-report-finds/"
       ]
     },
     {
       "outlet": "New York Times",
-      "count": 3,
+      "count": 2,
       "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 3
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 2
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/12/03/realestate/housing-market-near-nyc.html",
-        "https://www.nytimes.com/2026/12/03/realestate/housing-market-nyc.html",
-        "https://www.nytimes.com/2026/12/03/realestate/best-snowbird-cities.html"
-      ]
-    },
-    {
-      "outlet": "Better Homes & Gardens",
-      "count": 1,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 1
-      },
-      "sample_urls": [
-        "https://www.bhg.com/homekeeping/laundry-linens/linens/best-bath-towels/"
+        "https://www.nytimes.com/2026/12/04/realestate/ai-hurt-the-rental-market-so-he-used-it-to-find-an-apartment.html",
+        "https://www.nytimes.com/2026/12/04/realestate/rent-stabilized-apartment-hunt.html"
       ]
     },
     {
@@ -80,7 +57,7 @@
         "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
       },
       "sample_urls": [
-        "https://www.cubbyathome.com/best-toys-for-2-year-olds-80017628?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.cubbyathome.com/gibbon-slackboard-review-80052566?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
@@ -91,16 +68,6 @@
       },
       "sample_urls": [
         "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
-      ]
-    },
-    {
-      "outlet": "Southern Living",
-      "count": 1,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 1
-      },
-      "sample_urls": [
-        "https://www.southernliving.com/how-to-make-white-socks-look-new-12287793"
       ]
     }
   ]
