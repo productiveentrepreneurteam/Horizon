@@ -1,9 +1,32 @@
 {
-  "date": "2026-12-05",
-  "generated_utc": "2026-12-05T01:15:40Z",
+  "date": "2026-12-06",
+  "generated_utc": "2026-12-06T13:53:07Z",
   "keep_days": 31,
-  "count": 40,
+  "count": 42,
   "finds": [
+    {
+      "designers": [
+        "Darci Hether",
+        "Thecla Glueck"
+      ],
+      "title": "Explore the Beautiful Lighting Trends Bringing Warmth and Atmosphere to Bedrooms in 2027",
+      "url": "https://www.homesandgardens.com/decor/lighting/bedroom-lighting-trends-2027",
+      "outlet": "Homes & Gardens",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "designers": [
+        "Sarah Storms"
+      ],
+      "title": "Designers Gave Us These 8 Tricks to Instantly Make Any Bathroom Look More Expensive",
+      "url": "https://www.thespruce.com/how-to-make-a-bathroom-look-more-expensive-12268083",
+      "outlet": "The Spruce",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06"
+    },
     {
       "designers": [
         "Julie Beuerlein"
