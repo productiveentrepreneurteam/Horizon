@@ -1,91 +1,85 @@
 {
-  "date": "2026-12-06",
-  "generated_utc": "2026-12-06T13:53:07Z",
-  "unread_total": 49,
+  "date": "2026-12-07",
+  "generated_utc": "2026-12-07T00:11:52Z",
+  "unread_total": 29,
   "outlets": [
     {
       "outlet": "Wall Street Journal",
-      "count": 17,
+      "count": 7,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 17
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 7
       },
       "sample_urls": [
-        "https://www.wsj.com/style/fashion/inside-paris-hiltons-high-tech-spa-for-her-new-luxury-hotels-d6fbab52?mod=rss_style",
-        "https://www.wsj.com/arts-culture/food-cooking/open-fire-hearth-cooking-restaurants-8a1a86fc?mod=rss_style",
-        "https://www.wsj.com/lifestyle/relationships/ai-chatbot-wedding-planning-ed9144ba?mod=rss_style"
-      ]
-    },
-    {
-      "outlet": "The Spruce",
-      "count": 16,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 16
-      },
-      "sample_urls": [
-        "https://www.thespruce.com/holiday-decor-items-minimalists-never-buy-12268084",
-        "https://www.thespruce.com/shower-drain-smells-like-rotten-eggs-6832249",
-        "https://www.thespruce.com/what-is-islamic-architecture-5120474"
+        "https://www.wsj.com/tech/personal-tech/senate-democratic-leader-chuck-schumer-wont-run-in-2028-05376cf9?mod=rss_lifestyle",
+        "https://www.wsj.com/opinion/jewish-sovereignty-is-important-to-hanukkah-1ef57815?mod=rss_lifestyle",
+        "https://www.wsj.com/real-estate/luxury-homes/purple-powder-room-jupiter-fl-home-4927e40b?mod=LatestNewsRealEstate"
       ]
     },
     {
       "outlet": "Apartment Therapy",
-      "count": 9,
+      "count": 6,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 9
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 6
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/marbleized-storage-boxes-small-apartment-37702751?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/rock-climbing-attic-renovation-37703168?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/narrow-entryway-storage-makeover-37695192?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
-      ]
-    },
-    {
-      "outlet": "Better Homes & Gardens",
-      "count": 2,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 2
-      },
-      "sample_urls": [
-        "https://www.bhg.com/growing-garlic-indoors-12260404",
-        "https://www.bhg.com/what-to-declutter-from-closet-12260402"
-      ]
-    },
-    {
-      "outlet": "Real Simple",
-      "count": 2,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 2
-      },
-      "sample_urls": [
-        "https://www.realsimple.com/clutter-youll-never-see-in-a-minimalists-home-12324302",
-        "https://www.realsimple.com/amazon-no-power-tool-easy-home-upgrades-december-2026-12337096"
+        "https://www.apartmenttherapy.com/boring-beige-glam-guest-room-before-and-after-37703367?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/brown-to-purple-kitchen-cabinet-makeover-37703195?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/product-review-cozey-orian-sleeper-sofa-37703125?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
       "outlet": "Southern Living",
-      "count": 1,
+      "count": 5,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 1
+        "HTTP 403 - Cloudflare bot wall": 5
       },
       "sample_urls": [
-        "https://www.southernliving.com/secondhand-christmas-home-decor-items-12258754"
+        "https://www.southernliving.com/cabinet-colors-outdated-12344547",
+        "https://www.southernliving.com/front-porch-christmas-decorating-ideas-12258774",
+        "https://www.southernliving.com/signs-get-new-towels-12349350"
       ]
     },
     {
-      "outlet": "New York Times",
-      "count": 1,
+      "outlet": "The Spruce",
+      "count": 4,
       "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 1
+        "HTTP 403 - Cloudflare bot wall": 4
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/12/05/realestate/co-op-mail-hand-delivery-privacy-concerns.html"
+        "https://www.thespruce.com/what-is-luften-12268094",
+        "https://www.thespruce.com/best-essential-oil-brands-4802506",
+        "https://www.thespruce.com/the-one-thing-i-clean-every-sunday-that-makes-my-week-less-chaotic-12268099"
+      ]
+    },
+    {
+      "outlet": "Better Homes & Gardens",
+      "count": 3,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 3
+      },
+      "sample_urls": [
+        "https://www.bhg.com/growing-garlic-indoors-12260404",
+        "https://www.bhg.com/how-to-use-dishwasher-salt-12260407",
+        "https://www.bhg.com/how-to-clean-granite-countertops-12260406"
+      ]
+    },
+    {
+      "outlet": "Real Simple",
+      "count": 3,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 3
+      },
+      "sample_urls": [
+        "https://www.realsimple.com/home-organizing/decorating/best-removable-wallpaper",
+        "https://www.realsimple.com/how-to-care-for-a-money-tree-12278122",
+        "https://www.realsimple.com/how-to-prevent-hard-water-stains-on-bathroom-faucets-12278123"
       ]
     },
     {
       "outlet": "Luxe Magazine",
       "count": 1,
       "reasons": {
-        "ValueError: article body extraction collapsed: 174 chars of 2948 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
+        "ValueError: article body extraction collapsed: 174 chars of 2900 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
       },
       "sample_urls": [
         "https://luxesource.com/gold-list/kristen-ekeland-interiors/"

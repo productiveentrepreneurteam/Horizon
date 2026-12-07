@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-06",
-  "generated_utc": "2026-12-06T13:53:07Z",
+  "date": "2026-12-07",
+  "generated_utc": "2026-12-07T00:11:52Z",
   "keep_days": 31,
-  "count": 42,
+  "count": 41,
   "finds": [
     {
       "designers": [
@@ -14,7 +14,7 @@
       "outlet": "Homes & Gardens",
       "published": "2026-12-06",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "designers": [
@@ -472,17 +472,6 @@
       "published": "2026-11-06",
       "first_seen": "2026-11-06",
       "last_seen": "2026-11-06"
-    },
-    {
-      "designers": [
-        "Amanda Sinistaj"
-      ],
-      "title": "90s Decorating Trends That Should Stay in the Past, According to Designers",
-      "url": "https://www.bhg.com/90s-decor-to-skip-12190017",
-      "outlet": "Better Homes & Gardens",
-      "published": "2026-11-05",
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-11-05"
     }
   ]
 }
