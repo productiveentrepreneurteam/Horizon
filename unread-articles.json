@@ -1,85 +1,82 @@
 {
-  "date": "2026-12-07",
-  "generated_utc": "2026-12-07T00:11:52Z",
-  "unread_total": 29,
+  "date": "2026-12-08",
+  "generated_utc": "2026-12-08T06:53:02Z",
+  "unread_total": 30,
   "outlets": [
     {
-      "outlet": "Wall Street Journal",
-      "count": 7,
+      "outlet": "Apartment Therapy",
+      "count": 12,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 7
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 12
       },
       "sample_urls": [
-        "https://www.wsj.com/tech/personal-tech/senate-democratic-leader-chuck-schumer-wont-run-in-2028-05376cf9?mod=rss_lifestyle",
-        "https://www.wsj.com/opinion/jewish-sovereignty-is-important-to-hanukkah-1ef57815?mod=rss_lifestyle",
-        "https://www.wsj.com/real-estate/luxury-homes/purple-powder-room-jupiter-fl-home-4927e40b?mod=LatestNewsRealEstate"
+        "https://www.apartmenttherapy.com/aptware-french-marbleized-pottery-trend-2027-37702743?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/brown-outdated-wood-kitchen-makeover-37703537?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/last-chance-cozey-furniture-37703416?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
-      "outlet": "Apartment Therapy",
+      "outlet": "Wall Street Journal",
       "count": 6,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 6
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 6
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/boring-beige-glam-guest-room-before-and-after-37703367?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/brown-to-purple-kitchen-cabinet-makeover-37703195?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/product-review-cozey-orian-sleeper-sofa-37703125?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.wsj.com/business/retail/why-shoppers-are-suddenly-flocking-back-to-gap-041052a0?mod=rss_style",
+        "https://www.wsj.com/opinion/giving-10-isnt-a-new-idea-b586ee8e?mod=rss_lifestyle",
+        "https://www.wsj.com/arts-culture/film/2027-golden-globes-nominees-odyssey-invite-7d6932f7?mod=rss_style"
       ]
     },
     {
-      "outlet": "Southern Living",
+      "outlet": "Better Homes & Gardens",
       "count": 5,
       "reasons": {
         "HTTP 403 - Cloudflare bot wall": 5
       },
       "sample_urls": [
-        "https://www.southernliving.com/cabinet-colors-outdated-12344547",
-        "https://www.southernliving.com/front-porch-christmas-decorating-ideas-12258774",
-        "https://www.southernliving.com/signs-get-new-towels-12349350"
+        "https://www.bhg.com/best-portable-generators-6740674",
+        "https://www.bhg.com/kitchen/countertop/granite-and-quartz/",
+        "https://www.bhg.com/gardening/flowers/bulbs/how-to-grow-paperwhites/"
       ]
     },
     {
       "outlet": "The Spruce",
-      "count": 4,
+      "count": 2,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 4
+        "HTTP 403 - Cloudflare bot wall": 2
       },
       "sample_urls": [
-        "https://www.thespruce.com/what-is-luften-12268094",
-        "https://www.thespruce.com/best-essential-oil-brands-4802506",
-        "https://www.thespruce.com/the-one-thing-i-clean-every-sunday-that-makes-my-week-less-chaotic-12268099"
-      ]
-    },
-    {
-      "outlet": "Better Homes & Gardens",
-      "count": 3,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 3
-      },
-      "sample_urls": [
-        "https://www.bhg.com/growing-garlic-indoors-12260404",
-        "https://www.bhg.com/how-to-use-dishwasher-salt-12260407",
-        "https://www.bhg.com/how-to-clean-granite-countertops-12260406"
+        "https://www.thespruce.com/outdated-holiday-decor-back-in-style-12268108",
+        "https://www.thespruce.com/one-mistake-ruins-front-porch-12268100"
       ]
     },
     {
       "outlet": "Real Simple",
-      "count": 3,
+      "count": 2,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 3
+        "HTTP 403 - Cloudflare bot wall": 2
       },
       "sample_urls": [
-        "https://www.realsimple.com/home-organizing/decorating/best-removable-wallpaper",
-        "https://www.realsimple.com/how-to-care-for-a-money-tree-12278122",
-        "https://www.realsimple.com/how-to-prevent-hard-water-stains-on-bathroom-faucets-12278123"
+        "https://www.realsimple.com/new-years-eve-party-games-6834719",
+        "https://www.realsimple.com/paint-colors-that-hide-dirt-11710854"
+      ]
+    },
+    {
+      "outlet": "New York Times",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 2
+      },
+      "sample_urls": [
+        "https://www.nytimes.com/2026/12/07/realestate/manhattan-pied-a-terre-claire-vinson-philip-williams.html",
+        "https://www.nytimes.com/2026/12/07/realestate/altadena-rebuilding-eaton-fire.html"
       ]
     },
     {
       "outlet": "Luxe Magazine",
       "count": 1,
       "reasons": {
-        "ValueError: article body extraction collapsed: 174 chars of 2900 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
+        "ValueError: article body extraction collapsed: 174 chars of 2920 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
       },
       "sample_urls": [
         "https://luxesource.com/gold-list/kristen-ekeland-interiors/"

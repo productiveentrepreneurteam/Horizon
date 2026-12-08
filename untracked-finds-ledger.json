@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-07",
-  "generated_utc": "2026-12-07T00:11:52Z",
+  "date": "2026-12-08",
+  "generated_utc": "2026-12-08T06:53:02Z",
   "keep_days": 31,
-  "count": 41,
+  "count": 38,
   "finds": [
     {
       "designers": [
@@ -436,42 +436,6 @@
       "published": "2026-11-07",
       "first_seen": "2026-11-07",
       "last_seen": "2026-11-08"
-    },
-    {
-      "designers": [
-        "Barbra Fordyce",
-        "Elizabeth Cross-Beard"
-      ],
-      "title": "Designers Reveal the Fastest Way They’ve Updated a Living Room Under $100",
-      "url": "https://www.housebeautiful.com/room-decorating/living-family-rooms/a74352396/living-room-update-under-100/",
-      "outlet": "House Beautiful",
-      "published": "2026-11-06",
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-11-07"
-    },
-    {
-      "designers": [
-        "Colleen Simonds",
-        "Darci Hether",
-        "Krystal Reinhard"
-      ],
-      "title": "How to Make Your Living Room Feel Cozy, According to Designers",
-      "url": "https://www.goodhousekeeping.com/home/decorating-ideas/a74339003/cozy-living-room-design-ideas/",
-      "outlet": "Good Housekeeping",
-      "published": "2026-11-06",
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-11-06"
-    },
-    {
-      "designers": [
-        "Sarah Storms"
-      ],
-      "title": "A Bedroom Was \"50 Shades of Beige\" Until a Dream Redo with Painted Trim",
-      "url": "https://www.apartmenttherapy.com/primary-bedroom-makeover-with-subtle-color-drenching-ba-37698353?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-      "outlet": "Apartment Therapy",
-      "published": "2026-11-06",
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-11-06"
     }
   ]
 }
