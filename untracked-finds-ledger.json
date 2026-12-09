@@ -1,9 +1,21 @@
 {
-  "date": "2026-12-08",
-  "generated_utc": "2026-12-08T06:53:02Z",
+  "date": "2026-12-09",
+  "generated_utc": "2026-12-09T03:51:25Z",
   "keep_days": 31,
   "count": 38,
   "finds": [
+    {
+      "designers": [
+        "Courtney B Smith",
+        "Thecla Glueck"
+      ],
+      "title": "The “Oversized Rule” Is the Secret to Making Any Space Feel More Elevated, According to Designers",
+      "url": "https://www.housebeautiful.com/design-inspiration/a74519029/oversized-decor-ideas/",
+      "outlet": "House Beautiful",
+      "published": "2026-12-08",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-09"
+    },
     {
       "designers": [
         "Darci Hether",
@@ -425,17 +437,6 @@
       "published": "2026-11-09",
       "first_seen": "2026-11-09",
       "last_seen": "2026-11-10"
-    },
-    {
-      "designers": [
-        "Ayten Nadeau"
-      ],
-      "title": "Interior Designers Agree: Get Rid of These 8 Things for a More Timeless Home Entrance",
-      "url": "https://www.thespruce.com/things-to-get-rid-of-for-timeless-entryway-12194226",
-      "outlet": "The Spruce",
-      "published": "2026-11-07",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-08"
     }
   ]
 }

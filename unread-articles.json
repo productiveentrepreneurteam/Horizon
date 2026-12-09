@@ -1,82 +1,59 @@
 {
-  "date": "2026-12-08",
-  "generated_utc": "2026-12-08T06:53:02Z",
-  "unread_total": 30,
+  "date": "2026-12-09",
+  "generated_utc": "2026-12-09T03:51:25Z",
+  "unread_total": 17,
   "outlets": [
     {
       "outlet": "Apartment Therapy",
-      "count": 12,
+      "count": 7,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 12
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 7
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/aptware-french-marbleized-pottery-trend-2027-37702743?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/brown-outdated-wood-kitchen-makeover-37703537?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/last-chance-cozey-furniture-37703416?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.apartmenttherapy.com/pinterest-predicts-home-decor-trends-2027-37703952?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/drew-barrymore-walmart-ruffle-table-lamp-37703271?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/apartment-with-original-art-and-mcm-style-37698417?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
       "outlet": "Wall Street Journal",
-      "count": 6,
-      "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 6
-      },
-      "sample_urls": [
-        "https://www.wsj.com/business/retail/why-shoppers-are-suddenly-flocking-back-to-gap-041052a0?mod=rss_style",
-        "https://www.wsj.com/opinion/giving-10-isnt-a-new-idea-b586ee8e?mod=rss_lifestyle",
-        "https://www.wsj.com/arts-culture/film/2027-golden-globes-nominees-odyssey-invite-7d6932f7?mod=rss_style"
-      ]
-    },
-    {
-      "outlet": "Better Homes & Gardens",
       "count": 5,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 5
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 5
       },
       "sample_urls": [
-        "https://www.bhg.com/best-portable-generators-6740674",
-        "https://www.bhg.com/kitchen/countertop/granite-and-quartz/",
-        "https://www.bhg.com/gardening/flowers/bulbs/how-to-grow-paperwhites/"
-      ]
-    },
-    {
-      "outlet": "The Spruce",
-      "count": 2,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 2
-      },
-      "sample_urls": [
-        "https://www.thespruce.com/outdated-holiday-decor-back-in-style-12268108",
-        "https://www.thespruce.com/one-mistake-ruins-front-porch-12268100"
-      ]
-    },
-    {
-      "outlet": "Real Simple",
-      "count": 2,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 2
-      },
-      "sample_urls": [
-        "https://www.realsimple.com/new-years-eve-party-games-6834719",
-        "https://www.realsimple.com/paint-colors-that-hide-dirt-11710854"
+        "https://www.wsj.com/business/accenture-didnt-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-8622bc01?mod=rss_lifestyle",
+        "https://www.wsj.com/lifestyle/travel/credit-card-travel-insurance-doesnt-always-cover-as-much-as-you-think-71b941e8?mod=rss_lifestyle",
+        "https://www.wsj.com/real-estate/luxury-homes/dana-point-california-home-asks-135-million-3212a428?mod=LatestNewsRealEstate"
       ]
     },
     {
       "outlet": "New York Times",
-      "count": 2,
+      "count": 3,
       "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 2
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 3
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/12/07/realestate/manhattan-pied-a-terre-claire-vinson-philip-williams.html",
-        "https://www.nytimes.com/2026/12/07/realestate/altadena-rebuilding-eaton-fire.html"
+        "https://www.nytimes.com/2026/12/08/realestate/halle-berrys-longtime-home-sells-for-10-5-million.html",
+        "https://www.nytimes.com/2026/12/08/realestate/garden-coaching-ari-shapiro.html",
+        "https://www.nytimes.com/2026/12/08/realestate/squeezing-work-and-life-into-a-south-street-seaport-storefront.html"
+      ]
+    },
+    {
+      "outlet": "Cubby",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
+      },
+      "sample_urls": [
+        "https://www.cubbyathome.com/christmas-kids-movies-80052508?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
       "outlet": "Luxe Magazine",
       "count": 1,
       "reasons": {
-        "ValueError: article body extraction collapsed: 174 chars of 2920 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
+        "ValueError: article body extraction collapsed: 174 chars of 2917 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
       },
       "sample_urls": [
         "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
