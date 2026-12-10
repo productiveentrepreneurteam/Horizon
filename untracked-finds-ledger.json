@@ -1,9 +1,20 @@
 {
-  "date": "2026-12-09",
-  "generated_utc": "2026-12-09T03:51:25Z",
+  "date": "2026-12-10",
+  "generated_utc": "2026-12-10T07:47:15Z",
   "keep_days": 31,
-  "count": 38,
+  "count": 37,
   "finds": [
+    {
+      "designers": [
+        "Jenny Williamson"
+      ],
+      "title": "10 Underrated Furniture Pieces Designers Swear By to Make Any Space Feel Cozier",
+      "url": "https://www.thespruce.com/underrated-pieces-of-furniture-designers-swear-by-12268158",
+      "outlet": "The Spruce",
+      "published": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10"
+    },
     {
       "designers": [
         "Courtney B Smith",
@@ -15,18 +26,6 @@
       "published": "2026-12-08",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-09"
-    },
-    {
-      "designers": [
-        "Darci Hether",
-        "Thecla Glueck"
-      ],
-      "title": "Explore the Beautiful Lighting Trends Bringing Warmth and Atmosphere to Bedrooms in 2027",
-      "url": "https://www.homesandgardens.com/decor/lighting/bedroom-lighting-trends-2027",
-      "outlet": "Homes & Gardens",
-      "published": "2026-12-06",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07"
     },
     {
       "designers": [
@@ -370,17 +369,6 @@
       "published": "2026-11-17",
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-19"
-    },
-    {
-      "designers": [
-        "Hallie Malitsky"
-      ],
-      "title": "How to Choose the Perfect Coffee Table – The Ultimate Guide to Size, Shape, and Placement",
-      "url": "https://www.homesandgardens.com/decor/how-to-choose-a-coffee-table",
-      "outlet": "Homes & Gardens",
-      "published": "2026-11-17",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-17"
     },
     {
       "designers": [

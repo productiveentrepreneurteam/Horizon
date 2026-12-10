@@ -1,42 +1,89 @@
 {
-  "date": "2026-12-09",
-  "generated_utc": "2026-12-09T03:51:25Z",
-  "unread_total": 17,
+  "date": "2026-12-10",
+  "generated_utc": "2026-12-10T07:47:15Z",
+  "unread_total": 51,
   "outlets": [
     {
       "outlet": "Apartment Therapy",
-      "count": 7,
+      "count": 12,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 7
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 12
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/pinterest-predicts-home-decor-trends-2027-37703952?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/drew-barrymore-walmart-ruffle-table-lamp-37703271?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/apartment-with-original-art-and-mcm-style-37698417?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.apartmenttherapy.com/bedroom-layout-home-stager-advice-37704212?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/christmas-pyramid-holiday-trend-37704468?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/designer-diy-colorful-hallway-ba-37703944?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+      ]
+    },
+    {
+      "outlet": "Better Homes & Gardens",
+      "count": 10,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 10
+      },
+      "sample_urls": [
+        "https://www.bhg.com/decorating/storage/shelves/how-to-build-a-recessed-wall-shelf/",
+        "https://www.bhg.com/gardening/flowers/perennials/perennials-designed-to-survive-harsh-winters/",
+        "https://www.bhg.com/decorating/storage/organization-basics/room-organization-tips/"
       ]
     },
     {
       "outlet": "Wall Street Journal",
-      "count": 5,
+      "count": 10,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 5
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 10
       },
       "sample_urls": [
-        "https://www.wsj.com/business/accenture-didnt-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-8622bc01?mod=rss_lifestyle",
-        "https://www.wsj.com/lifestyle/travel/credit-card-travel-insurance-doesnt-always-cover-as-much-as-you-think-71b941e8?mod=rss_lifestyle",
-        "https://www.wsj.com/real-estate/luxury-homes/dana-point-california-home-asks-135-million-3212a428?mod=LatestNewsRealEstate"
+        "https://www.wsj.com/style/lobster-salad-nicky-hilton-rothschild-nanny-f7ded049?mod=rss_style",
+        "https://www.wsj.com/lifestyle/workplace/in-person-review-how-to-make-the-office-work-aa64fff1?mod=rss_lifestyle",
+        "https://www.wsj.com/style/fashion/festive-holiday-fashion-3bb5a124?mod=rss_style"
+      ]
+    },
+    {
+      "outlet": "The Spruce",
+      "count": 5,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 5
+      },
+      "sample_urls": [
+        "https://www.thespruce.com/how-to-make-living-room-look-expensive-12268163",
+        "https://www.thespruce.com/what-to-add-for-a-timeless-kitchen-12268152",
+        "https://www.thespruce.com/tacky-decor-mistakes-to-avoid-12268167"
       ]
     },
     {
       "outlet": "New York Times",
-      "count": 3,
+      "count": 5,
       "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 3
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 5
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/12/08/realestate/halle-berrys-longtime-home-sells-for-10-5-million.html",
-        "https://www.nytimes.com/2026/12/08/realestate/garden-coaching-ari-shapiro.html",
-        "https://www.nytimes.com/2026/12/08/realestate/squeezing-work-and-life-into-a-south-street-seaport-storefront.html"
+        "https://www.nytimes.com/2026/12/07/realestate/altadena-rebuilding-eaton-fire.html",
+        "https://www.nytimes.com/2026/12/09/realestate/which-1-million-home-would-you-pick.html",
+        "https://www.nytimes.com/2026/12/09/realestate/how-a-designer-carved-out-an-office-in-his-la-living-room.html"
+      ]
+    },
+    {
+      "outlet": "Real Simple",
+      "count": 4,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 4
+      },
+      "sample_urls": [
+        "https://www.realsimple.com/countertop-and-backsplash-pairings-that-always-work-12278159",
+        "https://www.realsimple.com/things-almost-everyone-has-trouble-decluttering-12278157",
+        "https://www.realsimple.com/holidays-entertaining/gifts/white-elephant-gift-ideas"
+      ]
+    },
+    {
+      "outlet": "Martha Stewart",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 2
+      },
+      "sample_urls": [
+        "https://www.marthastewart.com/should-you-turn-off-heater-when-using-fireplace-12357589",
+        "https://www.marthastewart.com/things-making-your-home-look-messier-12357595"
       ]
     },
     {
@@ -46,7 +93,17 @@
         "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
       },
       "sample_urls": [
-        "https://www.cubbyathome.com/christmas-kids-movies-80052508?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.cubbyathome.com/tween-movies-80052578?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+      ]
+    },
+    {
+      "outlet": "Kitchen Bath Design",
+      "count": 1,
+      "reasons": {
+        "HTTP 520 - HTTP 520": 1
+      },
+      "sample_urls": [
+        "https://www.kitchenbathdesign.com/all-is-vanity-2/"
       ]
     },
     {
