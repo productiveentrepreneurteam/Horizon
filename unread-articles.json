@@ -1,89 +1,42 @@
 {
-  "date": "2026-12-10",
-  "generated_utc": "2026-12-10T07:47:15Z",
-  "unread_total": 51,
+  "date": "2026-12-11",
+  "generated_utc": "2026-12-11T09:29:21Z",
+  "unread_total": 33,
   "outlets": [
     {
       "outlet": "Apartment Therapy",
-      "count": 12,
+      "count": 13,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 12
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 13
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/bedroom-layout-home-stager-advice-37704212?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/christmas-pyramid-holiday-trend-37704468?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/designer-diy-colorful-hallway-ba-37703944?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
-      ]
-    },
-    {
-      "outlet": "Better Homes & Gardens",
-      "count": 10,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 10
-      },
-      "sample_urls": [
-        "https://www.bhg.com/decorating/storage/shelves/how-to-build-a-recessed-wall-shelf/",
-        "https://www.bhg.com/gardening/flowers/perennials/perennials-designed-to-survive-harsh-winters/",
-        "https://www.bhg.com/decorating/storage/organization-basics/room-organization-tips/"
+        "https://www.apartmenttherapy.com/best-editor-tested-pottery-barn-bed-frames-37182176?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/lime-green-vintage-tile-kitchen-makeover-ba-37702769?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/vintage-quilt-trend-2027-37704423?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
       "outlet": "Wall Street Journal",
-      "count": 10,
+      "count": 11,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 10
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 11
       },
       "sample_urls": [
-        "https://www.wsj.com/style/lobster-salad-nicky-hilton-rothschild-nanny-f7ded049?mod=rss_style",
-        "https://www.wsj.com/lifestyle/workplace/in-person-review-how-to-make-the-office-work-aa64fff1?mod=rss_lifestyle",
-        "https://www.wsj.com/style/fashion/festive-holiday-fashion-3bb5a124?mod=rss_style"
-      ]
-    },
-    {
-      "outlet": "The Spruce",
-      "count": 5,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 5
-      },
-      "sample_urls": [
-        "https://www.thespruce.com/how-to-make-living-room-look-expensive-12268163",
-        "https://www.thespruce.com/what-to-add-for-a-timeless-kitchen-12268152",
-        "https://www.thespruce.com/tacky-decor-mistakes-to-avoid-12268167"
+        "https://www.wsj.com/health/clavicular-looksmaxxing-profile-824f2f5a?mod=rss_lifestyle",
+        "https://www.wsj.com/real-estate/luxury-homes/mamdani-pied-a-terre-tax-nyc-98169902?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/lifestyle/travel/rio-de-janeiro-farm-rio-7184a6b1?mod=rss_style"
       ]
     },
     {
       "outlet": "New York Times",
-      "count": 5,
+      "count": 7,
       "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 5
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 7
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/12/07/realestate/altadena-rebuilding-eaton-fire.html",
-        "https://www.nytimes.com/2026/12/09/realestate/which-1-million-home-would-you-pick.html",
-        "https://www.nytimes.com/2026/12/09/realestate/how-a-designer-carved-out-an-office-in-his-la-living-room.html"
-      ]
-    },
-    {
-      "outlet": "Real Simple",
-      "count": 4,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 4
-      },
-      "sample_urls": [
-        "https://www.realsimple.com/countertop-and-backsplash-pairings-that-always-work-12278159",
-        "https://www.realsimple.com/things-almost-everyone-has-trouble-decluttering-12278157",
-        "https://www.realsimple.com/holidays-entertaining/gifts/white-elephant-gift-ideas"
-      ]
-    },
-    {
-      "outlet": "Martha Stewart",
-      "count": 2,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 2
-      },
-      "sample_urls": [
-        "https://www.marthastewart.com/should-you-turn-off-heater-when-using-fireplace-12357589",
-        "https://www.marthastewart.com/things-making-your-home-look-messier-12357595"
+        "https://www.nytimes.com/2026/12/10/realestate/home-auction-winners.html",
+        "https://www.nytimes.com/2026/12/10/realestate/ai-photos-are-flooding-real-estate-listings-new-york-has-a-plan-to-change-that.html",
+        "https://www.nytimes.com/2026/12/09/realestate/unsheared-wild-christmas-tree-style.html"
       ]
     },
     {
@@ -93,17 +46,7 @@
         "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
       },
       "sample_urls": [
-        "https://www.cubbyathome.com/tween-movies-80052578?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
-      ]
-    },
-    {
-      "outlet": "Kitchen Bath Design",
-      "count": 1,
-      "reasons": {
-        "HTTP 520 - HTTP 520": 1
-      },
-      "sample_urls": [
-        "https://www.kitchenbathdesign.com/all-is-vanity-2/"
+        "https://www.cubbyathome.com/nugget-bugg-80052605?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {

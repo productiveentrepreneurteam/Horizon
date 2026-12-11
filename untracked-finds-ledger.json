@@ -1,19 +1,34 @@
 {
-  "date": "2026-12-10",
-  "generated_utc": "2026-12-10T07:47:15Z",
+  "date": "2026-12-11",
+  "generated_utc": "2026-12-11T09:29:21Z",
   "keep_days": 31,
   "count": 37,
   "finds": [
     {
       "designers": [
-        "Jenny Williamson"
+        "Bridget Tiek",
+        "Jenny Williamson",
+        "TIEK BYDAY",
+        "Thecla Glueck"
       ],
-      "title": "10 Underrated Furniture Pieces Designers Swear By to Make Any Space Feel Cozier",
-      "url": "https://www.thespruce.com/underrated-pieces-of-furniture-designers-swear-by-12268158",
-      "outlet": "The Spruce",
-      "published": "2026-12-09",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "title": "Designers Say These 6 Bedroom Trends Are About to Be Everywhere",
+      "url": "https://www.housebeautiful.com/room-decorating/bedrooms/a74348729/bedroom-trends-2027/",
+      "outlet": "House Beautiful",
+      "published": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "designers": [
+        "Darci Hether",
+        "Krystal Reinhard"
+      ],
+      "title": "7 Free Ways to Refresh Your Home by Rearranging What You Already Own",
+      "url": "https://www.bhg.com/shop-your-home-trend-12260446",
+      "outlet": "Better Homes & Gardens",
+      "published": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-11"
     },
     {
       "designers": [
@@ -414,17 +429,6 @@
       "published": "2026-11-14",
       "first_seen": "2026-11-14",
       "last_seen": "2026-11-17"
-    },
-    {
-      "designers": [
-        "Yvonne Harty"
-      ],
-      "title": "Designers Say This Common Living Room Mistake Is Making Your Space Look Tacky",
-      "url": "https://www.thespruce.com/tacky-living-room-mistake-12194264",
-      "outlet": "The Spruce",
-      "published": "2026-11-09",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-11-10"
     }
   ]
 }

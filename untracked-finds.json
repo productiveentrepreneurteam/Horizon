@@ -1,16 +1,29 @@
 {
-  "date": "2026-12-10",
-  "generated_utc": "2026-12-10T07:47:15Z",
-  "count": 1,
+  "date": "2026-12-11",
+  "generated_utc": "2026-12-11T09:29:21Z",
+  "count": 2,
   "finds": [
     {
       "designers": [
-        "Jenny Williamson"
+        "Krystal Reinhard",
+        "Darci Hether"
       ],
-      "title": "10 Underrated Furniture Pieces Designers Swear By to Make Any Space Feel Cozier",
-      "url": "https://www.thespruce.com/underrated-pieces-of-furniture-designers-swear-by-12268158",
-      "outlet": "The Spruce",
-      "published": "2026-12-09"
+      "title": "7 Free Ways to Refresh Your Home by Rearranging What You Already Own",
+      "url": "https://www.bhg.com/shop-your-home-trend-12260446",
+      "outlet": "Better Homes & Gardens",
+      "published": "2026-12-10"
+    },
+    {
+      "designers": [
+        "Jenny Williamson",
+        "Thecla Glueck",
+        "Bridget Tiek",
+        "TIEK BYDAY"
+      ],
+      "title": "Designers Say These 6 Bedroom Trends Are About to Be Everywhere",
+      "url": "https://www.housebeautiful.com/room-decorating/bedrooms/a74348729/bedroom-trends-2027/",
+      "outlet": "House Beautiful",
+      "published": "2026-12-10"
     }
   ]
 }
