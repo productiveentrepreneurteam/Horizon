@@ -1,52 +1,83 @@
 {
-  "date": "2026-12-11",
-  "generated_utc": "2026-12-11T09:29:21Z",
-  "unread_total": 33,
+  "date": "2026-12-12",
+  "generated_utc": "2026-12-12T09:43:33Z",
+  "unread_total": 32,
   "outlets": [
     {
-      "outlet": "Apartment Therapy",
-      "count": 13,
+      "outlet": "Wall Street Journal",
+      "count": 12,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 13
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 12
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/best-editor-tested-pottery-barn-bed-frames-37182176?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/lime-green-vintage-tile-kitchen-makeover-ba-37702769?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/vintage-quilt-trend-2027-37704423?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.wsj.com/style/design/monet-giverny-house-interiors-inspiration-79e93729?mod=rss_style",
+        "https://www.wsj.com/lifestyle/it-takes-five-seconds-to-rsvp-why-has-everyone-stopped-doing-it-6fa9b8fb?mod=rss_lifestyle",
+        "https://www.wsj.com/opinion/angels-on-the-tarmac-at-ohare-8f692f6d?mod=rss_lifestyle"
       ]
     },
     {
-      "outlet": "Wall Street Journal",
-      "count": 11,
+      "outlet": "Apartment Therapy",
+      "count": 10,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 11
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 10
       },
       "sample_urls": [
-        "https://www.wsj.com/health/clavicular-looksmaxxing-profile-824f2f5a?mod=rss_lifestyle",
-        "https://www.wsj.com/real-estate/luxury-homes/mamdani-pied-a-terre-tax-nyc-98169902?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/lifestyle/travel/rio-de-janeiro-farm-rio-7184a6b1?mod=rss_style"
+        "https://www.apartmenttherapy.com/condo-teal-bathroom-redo-ba-37704561?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/bilt-rewards-program-reviews-37697259?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/pantone-coty-aqua-splash-finds-37704052?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+      ]
+    },
+    {
+      "outlet": "The Spruce",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 2
+      },
+      "sample_urls": [
+        "https://www.thespruce.com/holiday-decorating-mistakes-12268198",
+        "https://www.thespruce.com/best-christmas-garlands-5080287"
+      ]
+    },
+    {
+      "outlet": "Better Homes & Gardens",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 2
+      },
+      "sample_urls": [
+        "https://www.bhg.com/best-white-elephant-gifts-5652448",
+        "https://www.bhg.com/best-gifts-for-coworkers-11845873"
       ]
     },
     {
       "outlet": "New York Times",
-      "count": 7,
+      "count": 2,
       "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 7
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 2
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/12/10/realestate/home-auction-winners.html",
-        "https://www.nytimes.com/2026/12/10/realestate/ai-photos-are-flooding-real-estate-listings-new-york-has-a-plan-to-change-that.html",
-        "https://www.nytimes.com/2026/12/09/realestate/unsheared-wild-christmas-tree-style.html"
+        "https://www.nytimes.com/2026/12/11/realestate/even-professional-designers-melt-over-winter-holiday-decorations.html",
+        "https://www.nytimes.com/2026/12/11/realestate/vintage-or-modern-choose-your-favorite-home-in-brussels.html"
       ]
     },
     {
-      "outlet": "Cubby",
+      "outlet": "Real Simple",
       "count": 1,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
+        "HTTP 403 - Cloudflare bot wall": 1
       },
       "sample_urls": [
-        "https://www.cubbyathome.com/nugget-bugg-80052605?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.realsimple.com/about-us-5546943"
+      ]
+    },
+    {
+      "outlet": "Martha Stewart",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 1
+      },
+      "sample_urls": [
+        "https://www.marthastewart.com/front-door-color-personality-12366842"
       ]
     },
     {
@@ -57,6 +88,16 @@
       },
       "sample_urls": [
         "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
+      ]
+    },
+    {
+      "outlet": "Southern Living",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 1
+      },
+      "sample_urls": [
+        "https://www.southernliving.com/how-to-use-vinegar-in-laundry-to-remove-odors-and-buildup-12263108"
       ]
     }
   ]
