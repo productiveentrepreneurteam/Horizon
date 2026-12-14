@@ -1,40 +1,30 @@
 {
-  "date": "2026-12-13",
-  "generated_utc": "2026-12-13T07:36:04Z",
-  "unread_total": 15,
+  "date": "2026-12-14",
+  "generated_utc": "2026-12-14T07:55:08Z",
+  "unread_total": 13,
   "outlets": [
     {
       "outlet": "Apartment Therapy",
-      "count": 9,
+      "count": 6,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 9
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 6
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/white-impractical-kitchen-makeover-ba-37703543?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/west-elm-sleeper-sofas-2027-37707270?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/moms-gifting-trick-nose-dive-candle-37704452?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.apartmenttherapy.com/thrift-storevintage-dresser-hidden-drawer-37702753?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/designer-lake-house-decorating-ideas-37704181?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/intricate-gray-white-bathroom-tiles-ba-37704596?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
       "outlet": "Wall Street Journal",
-      "count": 4,
+      "count": 6,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 4
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 6
       },
       "sample_urls": [
-        "https://www.wsj.com/personal-finance/inside-the-geriatric-summit-one-familys-solution-to-end-of-life-planning-86819c61?mod=rss_lifestyle",
-        "https://www.wsj.com/style/design/yellow-walls-inspired-by-monetand-spongebob-4fb77d77?mod=rss_style",
-        "https://www.wsj.com/lifestyle/you-got-invited-so-why-wont-you-rsvp-60ff7f04?mod=rss_lifestyle"
-      ]
-    },
-    {
-      "outlet": "New York Times",
-      "count": 1,
-      "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 1
-      },
-      "sample_urls": [
-        "https://www.nytimes.com/2026/12/12/realestate/illegal-apartment-tenant-rights.html"
+        "https://www.wsj.com/economy/the-g-20-is-pumping-up-the-newest-u-s-epicenter-for-wealth-and-power-41dc7041?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/opinion/work-gives-more-than-charity-d8b399e2?mod=rss_lifestyle",
+        "https://www.wsj.com/opinion/who-decides-if-an-ai-is-aligned-47696e43?mod=rss_lifestyle"
       ]
     },
     {
