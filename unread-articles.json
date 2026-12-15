@@ -1,37 +1,70 @@
 {
-  "date": "2026-12-14",
-  "generated_utc": "2026-12-14T07:55:08Z",
-  "unread_total": 13,
+  "date": "2026-12-15",
+  "generated_utc": "2026-12-15T14:32:08Z",
+  "unread_total": 22,
   "outlets": [
     {
       "outlet": "Apartment Therapy",
-      "count": 6,
+      "count": 10,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 6
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 10
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/thrift-storevintage-dresser-hidden-drawer-37702753?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/designer-lake-house-decorating-ideas-37704181?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/intricate-gray-white-bathroom-tiles-ba-37704596?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.apartmenttherapy.com/furniture-scale-decorating-mistake-37702752?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/ikea-finds-help-living-room-makeover-ba-37707137?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/white-blue-ikea-kitchen-makeover-ba-37707108?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
       "outlet": "Wall Street Journal",
-      "count": 6,
+      "count": 5,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 6
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 5
       },
       "sample_urls": [
-        "https://www.wsj.com/economy/the-g-20-is-pumping-up-the-newest-u-s-epicenter-for-wealth-and-power-41dc7041?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/opinion/work-gives-more-than-charity-d8b399e2?mod=rss_lifestyle",
-        "https://www.wsj.com/opinion/who-decides-if-an-ai-is-aligned-47696e43?mod=rss_lifestyle"
+        "https://www.wsj.com/real-estate/commercial/manhattans-high-end-office-market-is-entering-a-new-golden-era-f06f790e?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/lifestyle/relationships/gen-z-senior-citizen-friends-1445d8f0?mod=rss_lifestyle",
+        "https://www.wsj.com/opinion/jacky-liang-failing-families-and-killer-kids-3c3bf35a?mod=rss_lifestyle"
+      ]
+    },
+    {
+      "outlet": "New York Times",
+      "count": 3,
+      "reasons": {
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 3
+      },
+      "sample_urls": [
+        "https://www.nytimes.com/2026/12/15/realestate/a-czech-home-designed-by-and-for-an-artist.html",
+        "https://www.nytimes.com/2026/12/14/realestate/los-altos-california-home-renovation.html",
+        "https://www.nytimes.com/2026/12/14/realestate/renting-is-worth-it-when-you-have-a-60-second-commute.html"
+      ]
+    },
+    {
+      "outlet": "Cubby",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 2
+      },
+      "sample_urls": [
+        "https://www.cubbyathome.com/low-stimulation-shows-for-toddlers-80052675?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.cubbyathome.com/nex-playground-review-80053528?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+      ]
+    },
+    {
+      "outlet": "Mansion Global",
+      "count": 1,
+      "reasons": {
+        "HTTP 429 - HTTP 429": 1
+      },
+      "sample_urls": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYUdYVDZUU29UWUdGam1kVUNydnhiMkFNMTFQb1ljTDFxZlNCaGJIX3A1VFM2UGlOZjdWTHJEMFVMYWpDcFVmSVB4LVc4WXo1MnpTMmczZnIzZlB3RGJOTXJVTGxWMFhwUWlRNVpUbzU1NzY0QUhYdEtZRHExZEZCR0FidTdDdlVKUVFxcXF1SVo0T0V4TnZCNjhEMnVuSnBkVXVvUmRWMy1odXcwN3Aw0gG0AUFVX3lxTE5EMWdySEctOWRPcHMybEpIaWZmUi1veWZoeDczZzJ0U1VBekZRRkxrdzg4OTN1VFNhWVVXZ2tGdnlsQVhhWFVULVFlUzZkdF9nZU9MNG91WW5ENHZpVzVXX1M5bkZoVFMwektKOFlUUFdKU3k4LVlRaDZtN3k1b2VCMGxWOVZFUjBneW4tSEhic0tKQjJBYzlBTjl6V0VUMEQtS2NORmlaWTIzdC1wajNINXJRMw?oc=5"
       ]
     },
     {
       "outlet": "Luxe Magazine",
       "count": 1,
       "reasons": {
-        "ValueError: article body extraction collapsed: 174 chars of 2917 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
+        "ValueError: article body extraction collapsed: 160 chars of 2889 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
       },
       "sample_urls": [
         "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
