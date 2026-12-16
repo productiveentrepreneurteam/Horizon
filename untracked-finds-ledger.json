@@ -1,9 +1,20 @@
 {
-  "date": "2026-12-15",
-  "generated_utc": "2026-12-15T14:32:08Z",
+  "date": "2026-12-16",
+  "generated_utc": "2026-12-16T00:43:08Z",
   "keep_days": 31,
   "count": 41,
   "finds": [
+    {
+      "designers": [
+        "Krystal Reinhard"
+      ],
+      "title": "Why Designers Always Avoid Using THIS Paint Color in Historic Homes—and What They Use Instead",
+      "url": "https://www.housebeautiful.com/design-inspiration/a74690241/historic-home-paint-colors/",
+      "outlet": "House Beautiful",
+      "published": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16"
+    },
     {
       "designers": [
         "Sarah Cole"
@@ -459,17 +470,6 @@
       "outlet": "Good Housekeeping",
       "published": "2026-11-15",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-17"
-    },
-    {
-      "designers": [
-        "Suzanne Barrow"
-      ],
-      "title": "How to Create a Gorgeous Thanksgiving Tablescape, According to Design Pros",
-      "url": "https://www.goodhousekeeping.com/home/decorating-ideas/a74381440/tips-on-designing-thanksgiving-table/",
-      "outlet": "Good Housekeeping",
-      "published": "2026-11-14",
-      "first_seen": "2026-11-14",
       "last_seen": "2026-11-17"
     }
   ]
