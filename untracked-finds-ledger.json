@@ -1,9 +1,20 @@
 {
-  "date": "2026-12-16",
-  "generated_utc": "2026-12-16T00:43:08Z",
+  "date": "2026-12-17",
+  "generated_utc": "2026-12-17T11:24:02Z",
   "keep_days": 31,
-  "count": 41,
+  "count": 39,
   "finds": [
+    {
+      "designers": [
+        "Ayten Nadeau"
+      ],
+      "title": "We Asked Designers Which Dining Room Features People Regret Most—6 Things That Kept Coming Up",
+      "url": "https://www.thespruce.com/dining-room-features-people-regret-the-most-12290442",
+      "outlet": "The Spruce",
+      "published": "2026-12-17",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
     {
       "designers": [
         "Krystal Reinhard"
@@ -82,18 +93,6 @@
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-11"
-    },
-    {
-      "designers": [
-        "Courtney B Smith",
-        "Thecla Glueck"
-      ],
-      "title": "The “Oversized Rule” Is the Secret to Making Any Space Feel More Elevated, According to Designers",
-      "url": "https://www.housebeautiful.com/design-inspiration/a74519029/oversized-decor-ideas/",
-      "outlet": "House Beautiful",
-      "published": "2026-12-08",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09"
     },
     {
       "designers": [
@@ -447,29 +446,6 @@
       "outlet": "Better Homes & Gardens",
       "published": "2026-11-17",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-17"
-    },
-    {
-      "designers": [
-        "Lauren Saab"
-      ],
-      "title": "10 Small Changes That Make A Big Impact On Your Home’s Curb Appeal",
-      "url": "https://www.southernliving.com/small-changes-curb-appeal-12195114",
-      "outlet": "Southern Living",
-      "published": "2026-11-15",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-17"
-    },
-    {
-      "designers": [
-        "Jennifer Harkavy",
-        "Jessica Hobson"
-      ],
-      "title": "Where to Splurge and Save on Furniture, According to Designers",
-      "url": "https://www.goodhousekeeping.com/home/decorating-ideas/a74381498/guide-splurge-save-furniture/",
-      "outlet": "Good Housekeeping",
-      "published": "2026-11-15",
-      "first_seen": "2026-11-15",
       "last_seen": "2026-11-17"
     }
   ]
