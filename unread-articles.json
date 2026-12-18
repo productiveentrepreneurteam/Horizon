@@ -1,30 +1,42 @@
 {
-  "date": "2026-12-17",
-  "generated_utc": "2026-12-17T11:24:02Z",
-  "unread_total": 38,
+  "date": "2026-12-18",
+  "generated_utc": "2026-12-18T10:55:28Z",
+  "unread_total": 62,
   "outlets": [
     {
-      "outlet": "Apartment Therapy",
-      "count": 14,
+      "outlet": "The Spruce",
+      "count": 16,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 14
+        "HTTP 403 - Cloudflare bot wall": 16
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/color-drenched-terracotta-dining-room-ba-37707406?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/joybird-soren-outdoor-set-review-37700658?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/sams-club-plus-walmart-deal-december-2026-37707931?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.thespruce.com/essential-vintage-items-for-living-rooms-12290448",
+        "https://www.thespruce.com/common-thrifted-finds-that-are-dating-your-home-12290450",
+        "https://www.thespruce.com/are-electric-or-gas-tankless-water-heaters-more-efficient-12280458"
       ]
     },
     {
-      "outlet": "Wall Street Journal",
-      "count": 13,
+      "outlet": "Real Simple",
+      "count": 12,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 13
+        "HTTP 403 - Cloudflare bot wall": 12
       },
       "sample_urls": [
-        "https://www.wsj.com/arts-culture/best-movies-tv-books-music-2026-7ebaa18c?mod=rss_style",
-        "https://www.wsj.com/real-estate/luxury-homes/chattanooga-mountain-real-estate-a3114bdb?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3?mod=rss_lifestyle"
+        "https://www.realsimple.com/small-closet-design-trends-12327808",
+        "https://www.realsimple.com/interior-designer-approved-ceiling-lights-amazon-december-2026-12386036",
+        "https://www.realsimple.com/houzz-home-design-trends-report-2027-12386689"
+      ]
+    },
+    {
+      "outlet": "Apartment Therapy",
+      "count": 7,
+      "reasons": {
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 7
+      },
+      "sample_urls": [
+        "https://www.apartmenttherapy.com/portable-laundry-room-glow-up-37704246?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/dated-design-trends-for-2027-37707736?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/the-best-blackout-curtains-37683378?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
@@ -34,21 +46,66 @@
         "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 7
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/12/17/realestate/brian-wilson-los-angeles-estate-listing-for-sale.html",
-        "https://www.nytimes.com/2026/12/17/realestate/housing-market-nyc.html",
-        "https://www.nytimes.com/2026/12/17/realestate/homes-for-sale-near-nyc.html"
+        "https://www.nytimes.com/2026/12/18/realestate/three-easy-steps-for-winterizing-your-home.html",
+        "https://www.nytimes.com/2026/12/18/realestate/turning-a-doctors-office-into-a-home-demands-major-surgery.html",
+        "https://www.nytimes.com/2026/12/18/realestate/italy-piedmont-homes-for-sale.html"
       ]
     },
     {
-      "outlet": "Kitchen Bath Design",
-      "count": 4,
+      "outlet": "Better Homes & Gardens",
+      "count": 6,
       "reasons": {
-        "HTTP 520 - HTTP 520": 4
+        "HTTP 403 - Cloudflare bot wall": 6
       },
       "sample_urls": [
-        "https://www.kitchenbathdesign.com/visual-search-technology-launched-for-cabinetry/",
-        "https://www.kitchenbathdesign.com/coverings-2027-opens-attendee-registration/",
-        "https://www.kitchenbathdesign.com/blum-breaks-ground-on-nc-showroom-addition/"
+        "https://www.bhg.com/interior-design-icks-12262772",
+        "https://www.bhg.com/trimming-neighbors-tree-12262773",
+        "https://www.bhg.com/should-you-wrap-trees-for-winter-12379996"
+      ]
+    },
+    {
+      "outlet": "Wall Street Journal",
+      "count": 6,
+      "reasons": {
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 6
+      },
+      "sample_urls": [
+        "https://www.wsj.com/real-estate/luxury-homes/los-angeles-rams-tarzana-real-estate-0cad0261?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/lifestyle/fitness/4-40-a-m-workout-classes-0d8bd51b?mod=rss_lifestyle",
+        "https://www.wsj.com/lifestyle/relationships/gentle-parenting-backlash-discipline-b8f097fc?mod=rss_lifestyle"
+      ]
+    },
+    {
+      "outlet": "Southern Living",
+      "count": 5,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 5
+      },
+      "sample_urls": [
+        "https://www.southernliving.com/things-regret-estate-sale-12292328",
+        "https://www.southernliving.com/can-your-washing-machine-freeze-12387504",
+        "https://www.southernliving.com/how-to-clean-carpet-12387949"
+      ]
+    },
+    {
+      "outlet": "Martha Stewart",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 2
+      },
+      "sample_urls": [
+        "https://www.marthastewart.com/things-to-never-put-near-heat-vent-12382855",
+        "https://www.marthastewart.com/why-one-room-is-always-colder-12365730"
+      ]
+    },
+    {
+      "outlet": "Luxe Magazine",
+      "count": 1,
+      "reasons": {
+        "ValueError: article body extraction collapsed: 160 chars of 2912 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
+      },
+      "sample_urls": [
+        "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
       ]
     }
   ]

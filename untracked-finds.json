@@ -1,15 +1,25 @@
 {
-  "date": "2026-12-17",
-  "generated_utc": "2026-12-17T11:24:02Z",
-  "count": 1,
+  "date": "2026-12-18",
+  "generated_utc": "2026-12-18T10:55:28Z",
+  "count": 2,
   "finds": [
     {
       "designers": [
-        "Ayten Nadeau"
+        "Marcella Domonkos",
+        "Heather Kirk"
       ],
-      "title": "We Asked Designers Which Dining Room Features People Regret Most—6 Things That Kept Coming Up",
-      "url": "https://www.thespruce.com/dining-room-features-people-regret-the-most-12290442",
-      "outlet": "The Spruce",
+      "title": "Designers Are Using Tile in the Most Unexpected Way on This \"Boring\" Kitchen Feature",
+      "url": "https://www.housebeautiful.com/design-inspiration/a74723719/tiled-range-hoods-kitchen-design/",
+      "outlet": "House Beautiful",
+      "published": "2026-12-17"
+    },
+    {
+      "designers": [
+        "Dorothy Parker"
+      ],
+      "title": "The Holiday Table Gets Moody",
+      "url": "https://www.elledecor.com/design-decorate/a74567052/holiday-table-decor-ideas/",
+      "outlet": "Elle Decor USA",
       "published": "2026-12-17"
     }
   ]
