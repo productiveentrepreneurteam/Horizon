@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-18",
-  "generated_utc": "2026-12-18T10:55:28Z",
-  "unread_total": 62,
+  "date": "2026-12-19",
+  "generated_utc": "2026-12-19T10:27:10Z",
+  "unread_total": 71,
   "outlets": [
     {
       "outlet": "The Spruce",
-      "count": 16,
+      "count": 12,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 16
+        "HTTP 403 - Cloudflare bot wall": 12
       },
       "sample_urls": [
-        "https://www.thespruce.com/essential-vintage-items-for-living-rooms-12290448",
-        "https://www.thespruce.com/common-thrifted-finds-that-are-dating-your-home-12290450",
-        "https://www.thespruce.com/are-electric-or-gas-tankless-water-heaters-more-efficient-12280458"
+        "https://www.thespruce.com/make-a-bedroom-warm-and-welcoming-for-under-usd10-12290460",
+        "https://www.thespruce.com/what-designers-shop-for-at-antique-markets-12290457",
+        "https://www.thespruce.com/things-inviting-homes-always-have-12290459"
       ]
     },
     {
@@ -22,80 +22,90 @@
         "HTTP 403 - Cloudflare bot wall": 12
       },
       "sample_urls": [
-        "https://www.realsimple.com/small-closet-design-trends-12327808",
-        "https://www.realsimple.com/interior-designer-approved-ceiling-lights-amazon-december-2026-12386036",
-        "https://www.realsimple.com/houzz-home-design-trends-report-2027-12386689"
+        "https://www.realsimple.com/areas-you-should-refresh-every-season-according-to-designers-12278187",
+        "https://www.realsimple.com/larders-kitchen-storage-method-12278383",
+        "https://www.realsimple.com/vintage-christmas-decorations-that-could-be-valuable-12365019"
       ]
     },
     {
       "outlet": "Apartment Therapy",
-      "count": 7,
+      "count": 11,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 7
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 11
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/portable-laundry-room-glow-up-37704246?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/dated-design-trends-for-2027-37707736?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/the-best-blackout-curtains-37683378?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
-      ]
-    },
-    {
-      "outlet": "New York Times",
-      "count": 7,
-      "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 7
-      },
-      "sample_urls": [
-        "https://www.nytimes.com/2026/12/18/realestate/three-easy-steps-for-winterizing-your-home.html",
-        "https://www.nytimes.com/2026/12/18/realestate/turning-a-doctors-office-into-a-home-demands-major-surgery.html",
-        "https://www.nytimes.com/2026/12/18/realestate/italy-piedmont-homes-for-sale.html"
+        "https://www.apartmenttherapy.com/white-blue-joyful-1990s-kitchen-ba-37707918?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/best-pottery-barn-sleeper-sofas-2-37390453?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/quince-last-minute-gift-ideas-37708308?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
       "outlet": "Better Homes & Gardens",
-      "count": 6,
+      "count": 10,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 6
+        "HTTP 403 - Cloudflare bot wall": 10
       },
       "sample_urls": [
-        "https://www.bhg.com/interior-design-icks-12262772",
-        "https://www.bhg.com/trimming-neighbors-tree-12262773",
-        "https://www.bhg.com/should-you-wrap-trees-for-winter-12379996"
-      ]
-    },
-    {
-      "outlet": "Wall Street Journal",
-      "count": 6,
-      "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 6
-      },
-      "sample_urls": [
-        "https://www.wsj.com/real-estate/luxury-homes/los-angeles-rams-tarzana-real-estate-0cad0261?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/lifestyle/fitness/4-40-a-m-workout-classes-0d8bd51b?mod=rss_lifestyle",
-        "https://www.wsj.com/lifestyle/relationships/gentle-parenting-backlash-discipline-b8f097fc?mod=rss_lifestyle"
+        "https://www.bhg.com/scandinavian-inspired-accents-trend-12275482",
+        "https://www.bhg.com/paint-color-trends-for-2027-12248198",
+        "https://www.bhg.com/dollar-store-craft-supplies-12262752"
       ]
     },
     {
       "outlet": "Southern Living",
-      "count": 5,
+      "count": 10,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 5
+        "HTTP 403 - Cloudflare bot wall": 10
       },
       "sample_urls": [
-        "https://www.southernliving.com/things-regret-estate-sale-12292328",
-        "https://www.southernliving.com/can-your-washing-machine-freeze-12387504",
-        "https://www.southernliving.com/how-to-clean-carpet-12387949"
+        "https://www.southernliving.com/smart-home-upgrades-12393383",
+        "https://www.southernliving.com/kitchen-details-that-quietly-date-your-home-12293106",
+        "https://www.southernliving.com/home-always-feels-cluttered-have-too-many-things-12386398"
       ]
     },
     {
-      "outlet": "Martha Stewart",
-      "count": 2,
+      "outlet": "Wall Street Journal",
+      "count": 7,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 2
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 7
       },
       "sample_urls": [
-        "https://www.marthastewart.com/things-to-never-put-near-heat-vent-12382855",
-        "https://www.marthastewart.com/why-one-room-is-always-colder-12365730"
+        "https://www.wsj.com/real-estate/luxury-homes/william-leitch-house-madison-wisconsin-e6b272f1?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/opinion/the-lesson-of-macy-gilliams-diy-sweater-d8821db7?mod=rss_style",
+        "https://www.wsj.com/real-estate/luxury-homes/million-dollar-home-buyers-are-flocking-to-three-chattanooga-mountains-f53126ac?mod=LatestNewsRealEstate"
+      ]
+    },
+    {
+      "outlet": "New York Times",
+      "count": 5,
+      "reasons": {
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 5
+      },
+      "sample_urls": [
+        "https://www.nytimes.com/2026/12/19/realestate/can-my-condo-board-invest-the-hoa-fees-we-pay.html",
+        "https://www.nytimes.com/2026/12/17/realestate/homes-for-sale-near-nyc.html",
+        "https://www.nytimes.com/2026/12/18/realestate/three-easy-steps-for-winterizing-your-home.html"
+      ]
+    },
+    {
+      "outlet": "Kitchen Bath Design",
+      "count": 2,
+      "reasons": {
+        "HTTP 520 - HTTP 520": 2
+      },
+      "sample_urls": [
+        "https://www.kitchenbathdesign.com/california-approves-ban-of-quartz-countertops/",
+        "https://www.kitchenbathdesign.com/nkba-members-push-back-on-significant-dues-increase/"
+      ]
+    },
+    {
+      "outlet": "Cubby",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
+      },
+      "sample_urls": [
+        "https://www.cubbyathome.com/fairytale-kids-bedroom-makeover-80053557?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {

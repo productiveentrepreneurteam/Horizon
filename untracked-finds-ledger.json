@@ -1,9 +1,20 @@
 {
-  "date": "2026-12-18",
-  "generated_utc": "2026-12-18T10:55:28Z",
+  "date": "2026-12-19",
+  "generated_utc": "2026-12-19T10:27:10Z",
   "keep_days": 31,
-  "count": 41,
+  "count": 38,
   "finds": [
+    {
+      "designers": [
+        "Peggy Haddad"
+      ],
+      "title": "Colorado | Interior Designers",
+      "url": "https://www.coloradohomesmag.com/colorado-interior-designers-4/",
+      "outlet": "Colorado Homes",
+      "published": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
     {
       "designers": [
         "Ayten Nadeau"
@@ -17,18 +28,6 @@
     },
     {
       "designers": [
-        "Heather Kirk",
-        "Marcella Domonkos"
-      ],
-      "title": "Designers Are Using Tile in the Most Unexpected Way on This \"Boring\" Kitchen Feature",
-      "url": "https://www.housebeautiful.com/design-inspiration/a74723719/tiled-range-hoods-kitchen-design/",
-      "outlet": "House Beautiful",
-      "published": "2026-12-17",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "designers": [
         "Dorothy Parker"
       ],
       "title": "The Holiday Table Gets Moody",
@@ -37,17 +36,6 @@
       "published": "2026-12-17",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-18"
-    },
-    {
-      "designers": [
-        "Krystal Reinhard"
-      ],
-      "title": "Why Designers Always Avoid Using THIS Paint Color in Historic Homes—and What They Use Instead",
-      "url": "https://www.housebeautiful.com/design-inspiration/a74690241/historic-home-paint-colors/",
-      "outlet": "House Beautiful",
-      "published": "2026-12-15",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16"
     },
     {
       "designers": [
@@ -448,28 +436,6 @@
       "published": "2026-11-18",
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-19"
-    },
-    {
-      "designers": [
-        "Sarah Cole"
-      ],
-      "title": "The “Scottish Country House” Look Is the Cozy Interior Trend Designers Say to Know This Season",
-      "url": "https://www.housebeautiful.com/design-inspiration/a74454910/scottish-country-house-decor/",
-      "outlet": "House Beautiful",
-      "published": "2026-11-17",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-19"
-    },
-    {
-      "designers": [
-        "Peggy Haddad"
-      ],
-      "title": "7 Ways Designers Are Updating Grandma’s Lace for a Fresh, Modern Look at Home",
-      "url": "https://www.bhg.com/lace-decor-trend-12190181",
-      "outlet": "Better Homes & Gardens",
-      "published": "2026-11-17",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-17"
     }
   ]
 }
