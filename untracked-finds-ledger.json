@@ -1,9 +1,31 @@
 {
-  "date": "2026-12-19",
-  "generated_utc": "2026-12-19T10:27:10Z",
+  "date": "2026-12-20",
+  "generated_utc": "2026-12-20T10:27:24Z",
   "keep_days": 31,
-  "count": 38,
+  "count": 39,
   "finds": [
+    {
+      "designers": [
+        "Thecla Glueck"
+      ],
+      "title": "The Biggest Living Room Color Trends of 2027 Are Rich, Expressive, and Full of Personality – Here's What Designers Are Loving",
+      "url": "https://www.homesandgardens.com/decor/living-rooms/living-room-color-trends-2027",
+      "outlet": "Homes & Gardens",
+      "published": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "designers": [
+        "Jody Jones"
+      ],
+      "title": "Quick and Easy Ways to Make Your Guest Bathroom Feel More Expensive – No Renovation Required",
+      "url": "https://www.homesandgardens.com/decor/bathrooms/how-to-make-a-guest-bathroom-feel-more-expensive",
+      "outlet": "Homes & Gardens",
+      "published": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
     {
       "designers": [
         "Peggy Haddad"
@@ -425,17 +447,6 @@
       "published": "2026-11-20",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-21"
-    },
-    {
-      "designers": [
-        "Kathleen Hay"
-      ],
-      "title": "13 Kitchen Decorating Ideas Designers Can't Wait to Say Goodbye To",
-      "url": "https://www.veranda.com/decorating-ideas/advice-from-designers/a61710878/kitchen-ideas-designers-are-over/",
-      "outlet": "Veranda",
-      "published": "2026-11-18",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
     }
   ]
 }

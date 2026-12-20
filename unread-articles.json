@@ -1,101 +1,78 @@
 {
-  "date": "2026-12-19",
-  "generated_utc": "2026-12-19T10:27:10Z",
-  "unread_total": 71,
+  "date": "2026-12-20",
+  "generated_utc": "2026-12-20T10:27:24Z",
+  "unread_total": 52,
   "outlets": [
     {
-      "outlet": "The Spruce",
+      "outlet": "Southern Living",
       "count": 12,
       "reasons": {
         "HTTP 403 - Cloudflare bot wall": 12
       },
       "sample_urls": [
-        "https://www.thespruce.com/make-a-bedroom-warm-and-welcoming-for-under-usd10-12290460",
-        "https://www.thespruce.com/what-designers-shop-for-at-antique-markets-12290457",
-        "https://www.thespruce.com/things-inviting-homes-always-have-12290459"
+        "https://www.southernliving.com/decluttering-mistakes-12293110",
+        "https://www.southernliving.com/what-to-donate-to-a-food-bank-and-what-to-avoid-12391491",
+        "https://www.southernliving.com/things-clean-on-wednesday-12292348"
+      ]
+    },
+    {
+      "outlet": "The Spruce",
+      "count": 11,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 11
+      },
+      "sample_urls": [
+        "https://www.thespruce.com/70s-living-room-ideas-8650033",
+        "https://www.thespruce.com/things-to-use-instead-of-driveway-salt-12290472",
+        "https://www.thespruce.com/is-it-safe-to-leave-your-propane-tank-outside-in-the-cold-12290476"
       ]
     },
     {
       "outlet": "Real Simple",
-      "count": 12,
+      "count": 10,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 12
+        "HTTP 403 - Cloudflare bot wall": 10
       },
       "sample_urls": [
-        "https://www.realsimple.com/areas-you-should-refresh-every-season-according-to-designers-12278187",
-        "https://www.realsimple.com/larders-kitchen-storage-method-12278383",
-        "https://www.realsimple.com/vintage-christmas-decorations-that-could-be-valuable-12365019"
+        "https://www.realsimple.com/easy-home-fixes-to-tackle-before-the-year-ends-12353814",
+        "https://www.realsimple.com/clarks-westlynn-bella-loafers-amazon-deal-december-2026-12386919",
+        "https://www.realsimple.com/podiatrist-recommended-shoes-for-knee-pain-december-2026-12289472"
       ]
     },
     {
       "outlet": "Apartment Therapy",
-      "count": 11,
+      "count": 8,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 11
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 8
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/white-blue-joyful-1990s-kitchen-ba-37707918?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/best-pottery-barn-sleeper-sofas-2-37390453?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/quince-last-minute-gift-ideas-37708308?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.apartmenttherapy.com/decluttering-keep-after-80-37704245?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/jeff-leatham-christmas-flower-tip-37692092?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/2026-most-beautiful-colors-according-to-editors-37704286?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
       "outlet": "Better Homes & Gardens",
-      "count": 10,
+      "count": 4,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 10
+        "HTTP 403 - Cloudflare bot wall": 4
       },
       "sample_urls": [
-        "https://www.bhg.com/scandinavian-inspired-accents-trend-12275482",
-        "https://www.bhg.com/paint-color-trends-for-2027-12248198",
-        "https://www.bhg.com/dollar-store-craft-supplies-12262752"
-      ]
-    },
-    {
-      "outlet": "Southern Living",
-      "count": 10,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 10
-      },
-      "sample_urls": [
-        "https://www.southernliving.com/smart-home-upgrades-12393383",
-        "https://www.southernliving.com/kitchen-details-that-quietly-date-your-home-12293106",
-        "https://www.southernliving.com/home-always-feels-cluttered-have-too-many-things-12386398"
+        "https://www.bhg.com/jackery-solar-generator-amazon-december-2026-12385921",
+        "https://www.bhg.com/roots-growing-on-christmas-cactus-stems-12385743",
+        "https://www.bhg.com/kitchen-upgrades-hurt-resale-value-11948271"
       ]
     },
     {
       "outlet": "Wall Street Journal",
-      "count": 7,
+      "count": 4,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 7
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 4
       },
       "sample_urls": [
-        "https://www.wsj.com/real-estate/luxury-homes/william-leitch-house-madison-wisconsin-e6b272f1?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/opinion/the-lesson-of-macy-gilliams-diy-sweater-d8821db7?mod=rss_style",
-        "https://www.wsj.com/real-estate/luxury-homes/million-dollar-home-buyers-are-flocking-to-three-chattanooga-mountains-f53126ac?mod=LatestNewsRealEstate"
-      ]
-    },
-    {
-      "outlet": "New York Times",
-      "count": 5,
-      "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 5
-      },
-      "sample_urls": [
-        "https://www.nytimes.com/2026/12/19/realestate/can-my-condo-board-invest-the-hoa-fees-we-pay.html",
-        "https://www.nytimes.com/2026/12/17/realestate/homes-for-sale-near-nyc.html",
-        "https://www.nytimes.com/2026/12/18/realestate/three-easy-steps-for-winterizing-your-home.html"
-      ]
-    },
-    {
-      "outlet": "Kitchen Bath Design",
-      "count": 2,
-      "reasons": {
-        "HTTP 520 - HTTP 520": 2
-      },
-      "sample_urls": [
-        "https://www.kitchenbathdesign.com/california-approves-ban-of-quartz-countertops/",
-        "https://www.kitchenbathdesign.com/nkba-members-push-back-on-significant-dues-increase/"
+        "https://www.wsj.com/real-estate/luxury-homes/historic-homes-an-1880s-adirondack-mountain-retreat-7f37ee41?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/style/icymi-our-favorite-features-from-2026-1f2f33d2?mod=rss_style",
+        "https://www.wsj.com/articles/news-quiz-for-dec-19-2026-a70e5c57?mod=rss_lifestyle"
       ]
     },
     {
@@ -105,7 +82,17 @@
         "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
       },
       "sample_urls": [
-        "https://www.cubbyathome.com/fairytale-kids-bedroom-makeover-80053557?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.cubbyathome.com/cubby-bunk-bed-buying-guide-80003360?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+      ]
+    },
+    {
+      "outlet": "New York Times",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 1
+      },
+      "sample_urls": [
+        "https://www.nytimes.com/2026/12/19/realestate/can-my-condo-board-invest-the-hoa-fees-we-pay.html"
       ]
     },
     {

@@ -1,16 +1,25 @@
 {
-  "date": "2026-12-19",
-  "generated_utc": "2026-12-19T10:27:10Z",
-  "count": 1,
+  "date": "2026-12-20",
+  "generated_utc": "2026-12-20T10:27:24Z",
+  "count": 2,
   "finds": [
     {
       "designers": [
-        "Peggy Haddad"
+        "Thecla Glueck"
       ],
-      "title": "Colorado | Interior Designers",
-      "url": "https://www.coloradohomesmag.com/colorado-interior-designers-4/",
-      "outlet": "Colorado Homes",
-      "published": "2026-12-18"
+      "title": "The Biggest Living Room Color Trends of 2027 Are Rich, Expressive, and Full of Personality – Here's What Designers Are Loving",
+      "url": "https://www.homesandgardens.com/decor/living-rooms/living-room-color-trends-2027",
+      "outlet": "Homes & Gardens",
+      "published": "2026-12-20"
+    },
+    {
+      "designers": [
+        "Jody Jones"
+      ],
+      "title": "Quick and Easy Ways to Make Your Guest Bathroom Feel More Expensive – No Renovation Required",
+      "url": "https://www.homesandgardens.com/decor/bathrooms/how-to-make-a-guest-bathroom-feel-more-expensive",
+      "outlet": "Homes & Gardens",
+      "published": "2026-12-20"
     }
   ]
 }
