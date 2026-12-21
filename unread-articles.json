@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-20",
-  "generated_utc": "2026-12-20T10:27:24Z",
-  "unread_total": 52,
+  "date": "2026-12-21",
+  "generated_utc": "2026-12-21T12:11:04Z",
+  "unread_total": 108,
   "outlets": [
     {
-      "outlet": "Southern Living",
-      "count": 12,
+      "outlet": "The Spruce",
+      "count": 50,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 12
+        "HTTP 403 - Cloudflare bot wall": 50
       },
       "sample_urls": [
-        "https://www.southernliving.com/decluttering-mistakes-12293110",
-        "https://www.southernliving.com/what-to-donate-to-a-food-bank-and-what-to-avoid-12391491",
-        "https://www.southernliving.com/things-clean-on-wednesday-12292348"
+        "https://www.thespruce.com/kitchen-tile-to-wood-floor-transition-ideas-8734592",
+        "https://www.thespruce.com/coffee-table-height-8683025",
+        "https://www.thespruce.com/types-of-dressers-7558574"
       ]
     },
     {
-      "outlet": "The Spruce",
-      "count": 11,
+      "outlet": "Southern Living",
+      "count": 19,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 11
+        "HTTP 403 - Cloudflare bot wall": 19
       },
       "sample_urls": [
-        "https://www.thespruce.com/70s-living-room-ideas-8650033",
-        "https://www.thespruce.com/things-to-use-instead-of-driveway-salt-12290472",
-        "https://www.thespruce.com/is-it-safe-to-leave-your-propane-tank-outside-in-the-cold-12290476"
+        "https://www.southernliving.com/remove-kitchen-counters-12391504",
+        "https://www.southernliving.com/small-design-changes-big-impact-12368377",
+        "https://www.southernliving.com/organizing-tricks-grandma-12399950"
       ]
     },
     {
       "outlet": "Real Simple",
-      "count": 10,
+      "count": 14,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 10
+        "HTTP 403 - Cloudflare bot wall": 14
       },
       "sample_urls": [
-        "https://www.realsimple.com/easy-home-fixes-to-tackle-before-the-year-ends-12353814",
         "https://www.realsimple.com/clarks-westlynn-bella-loafers-amazon-deal-december-2026-12386919",
-        "https://www.realsimple.com/podiatrist-recommended-shoes-for-knee-pain-december-2026-12289472"
-      ]
-    },
-    {
-      "outlet": "Apartment Therapy",
-      "count": 8,
-      "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 8
-      },
-      "sample_urls": [
-        "https://www.apartmenttherapy.com/decluttering-keep-after-80-37704245?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/jeff-leatham-christmas-flower-tip-37692092?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/2026-most-beautiful-colors-according-to-editors-37704286?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.realsimple.com/minimalist-rules-for-clutter-free-living-room-12353837",
+        "https://www.realsimple.com/thermostat-setting-for-when-you-are-away-in-winter-12365006"
       ]
     },
     {
       "outlet": "Better Homes & Gardens",
-      "count": 4,
+      "count": 8,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 4
+        "HTTP 403 - Cloudflare bot wall": 8
       },
       "sample_urls": [
-        "https://www.bhg.com/jackery-solar-generator-amazon-december-2026-12385921",
-        "https://www.bhg.com/roots-growing-on-christmas-cactus-stems-12385743",
-        "https://www.bhg.com/kitchen-upgrades-hurt-resale-value-11948271"
+        "https://www.bhg.com/things-to-keep-in-storm-shelter-12385742",
+        "https://www.bhg.com/tour-home-while-raining-12008264",
+        "https://www.bhg.com/does-your-home-have-lead-pipes-12380796"
+      ]
+    },
+    {
+      "outlet": "Apartment Therapy",
+      "count": 7,
+      "reasons": {
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 7
+      },
+      "sample_urls": [
+        "https://www.apartmenttherapy.com/historic-twilight-window-lighting-idea-37704315?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/300-dollar-green-white-kitchen-cabinet-makeover-ba-37707963?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/red-kitchen-cabinets-trend-2027-37708040?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
@@ -70,9 +70,31 @@
         "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 4
       },
       "sample_urls": [
-        "https://www.wsj.com/real-estate/luxury-homes/historic-homes-an-1880s-adirondack-mountain-retreat-7f37ee41?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/style/icymi-our-favorite-features-from-2026-1f2f33d2?mod=rss_style",
-        "https://www.wsj.com/articles/news-quiz-for-dec-19-2026-a70e5c57?mod=rss_lifestyle"
+        "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/lifestyle/2026-year-in-culture-objects-quiz-d1455888?mod=rss_lifestyle",
+        "https://www.wsj.com/tech/ai/secular-solstice-ai-anthropic-openai-38ea7398?mod=rss_lifestyle"
+      ]
+    },
+    {
+      "outlet": "Martha Stewart",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 2
+      },
+      "sample_urls": [
+        "https://www.marthastewart.com/how-to-remove-icicles-without-ladder-12366412",
+        "https://www.marthastewart.com/appliances-to-leave-plugged-in-12386636"
+      ]
+    },
+    {
+      "outlet": "New York Times",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 2
+      },
+      "sample_urls": [
+        "https://www.nytimes.com/2026/12/21/realestate/she-turned-mary-kate-olsens-shelved-reno-project-into-a-chic-monastery.html",
+        "https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html"
       ]
     },
     {
@@ -82,17 +104,7 @@
         "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
       },
       "sample_urls": [
-        "https://www.cubbyathome.com/cubby-bunk-bed-buying-guide-80003360?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
-      ]
-    },
-    {
-      "outlet": "New York Times",
-      "count": 1,
-      "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 1
-      },
-      "sample_urls": [
-        "https://www.nytimes.com/2026/12/19/realestate/can-my-condo-board-invest-the-hoa-fees-we-pay.html"
+        "https://www.cubbyathome.com/amazon-liuoud-review-towel-rack-80053562?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
