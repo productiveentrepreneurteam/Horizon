@@ -1,9 +1,20 @@
 {
-  "date": "2026-12-22",
-  "generated_utc": "2026-12-22T00:48:20Z",
+  "date": "2026-12-23",
+  "generated_utc": "2026-12-23T11:56:19Z",
   "keep_days": 31,
-  "count": 39,
+  "count": 38,
   "finds": [
+    {
+      "designers": [
+        "Amy Peltier"
+      ],
+      "title": "10 design trends that left their mark on 2026",
+      "url": "https://businessofhome.com/articles/10-design-trends-that-left-their-mark-on-2026.html",
+      "outlet": "Business of Home",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23"
+    },
     {
       "designers": [
         "Sarah Cole"
@@ -425,28 +436,6 @@
       "published": "2026-11-25",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-26"
-    },
-    {
-      "designers": [
-        "Reanna Channer"
-      ],
-      "title": "A Retired Couple Had a Dream of Waterfront Living—Tour Their Stunning Biophilic-Inspired Home",
-      "url": "https://sunset.com/home-garden/home-tours/anacortes-biophilic-house",
-      "outlet": "Sunset",
-      "published": "2026-11-21",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-22"
-    },
-    {
-      "designers": [
-        "Peggy Haddad"
-      ],
-      "title": "These Two Elements Are Guaranteed to Make Your Screened Porch Cozy and Stylish, According to Designers",
-      "url": "https://dengarden.com/design/what-makes-screened-porch-cozy",
-      "outlet": "Dengarden",
-      "published": "2026-11-21",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-22"
     }
   ]
 }
