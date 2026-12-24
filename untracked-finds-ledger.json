@@ -1,9 +1,20 @@
 {
-  "date": "2026-12-23",
-  "generated_utc": "2026-12-23T11:56:19Z",
+  "date": "2026-12-24",
+  "generated_utc": "2026-12-24T12:01:09Z",
   "keep_days": 31,
-  "count": 38,
+  "count": 39,
   "finds": [
+    {
+      "designers": [
+        "Gaia Guidi Filippi"
+      ],
+      "title": "If Your Kitchen Cabinets Are Feeling Outdated, Designers Say These 7 Paint Colors May Be to Blame",
+      "url": "https://www.thespruce.com/outdated-kitchen-cabinet-colors-12351784",
+      "outlet": "The Spruce",
+      "published": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24"
+    },
     {
       "designers": [
         "Amy Peltier"

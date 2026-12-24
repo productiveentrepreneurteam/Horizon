@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
-  "generated_utc": "2026-12-23T11:56:19Z",
-  "unread_total": 79,
+  "date": "2026-12-24",
+  "generated_utc": "2026-12-24T12:01:09Z",
+  "unread_total": 40,
   "outlets": [
     {
       "outlet": "Wall Street Journal",
@@ -10,69 +10,33 @@
         "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 17
       },
       "sample_urls": [
-        "https://www.wsj.com/lifestyle/cars/luxury-kids-cars-ride-on-porsche-mercedes-maybach-range-rover-8077c3ef?mod=rss_lifestyle",
-        "https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a?mod=rss_lifestyle",
-        "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=LatestNewsRealEstate"
-      ]
-    },
-    {
-      "outlet": "Real Simple",
-      "count": 15,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 15
-      },
-      "sample_urls": [
-        "https://www.realsimple.com/household-items-to-move-before-a-cold-snap-12365409",
-        "https://www.realsimple.com/athlefit-kitten-heel-pointed-toe-ankle-boots-amazon-deal-december-2026-12289516",
-        "https://www.realsimple.com/vellure-door-draft-stopper-amazon-deal-december-2026-12289515"
-      ]
-    },
-    {
-      "outlet": "Southern Living",
-      "count": 15,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 15
-      },
-      "sample_urls": [
-        "https://www.southernliving.com/bedroom-staples-thrift-12293122",
-        "https://www.southernliving.com/home-choices-you-may-regret-in-5-years-12292431",
-        "https://www.southernliving.com/how-to-keep-mice-from-chewing-wires-in-your-walls-12406655"
-      ]
-    },
-    {
-      "outlet": "Better Homes & Gardens",
-      "count": 11,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 11
-      },
-      "sample_urls": [
-        "https://www.bhg.com/best-glidden-paint-colors-8362883",
-        "https://www.bhg.com/is-fabric-softener-bad-for-washing-machines-7110153",
-        "https://www.bhg.com/cottagecore-decorating-ideas-6831706"
+        "https://www.wsj.com/world/trump-weighs-military-force-in-cuba-as-top-advisers-warn-of-risks-bda5339d?mod=rss_lifestyle",
+        "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/lifestyle/relationships/luxury-retreats-and-1-000-therapists-the-big-business-of-family-estrangement-d2e39126?mod=rss_lifestyle"
       ]
     },
     {
       "outlet": "Apartment Therapy",
-      "count": 8,
+      "count": 5,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 8
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 5
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/quince-down-alternative-comforter-lightweight-review-37210072?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/diy-install-closet-systems-265300?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/10-best-space-saving-side-tables-for-small-apartments-241431?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.apartmenttherapy.com/top-10-the-best-sofas-under-800-232764?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/best-bath-mats-37709057?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/rental-home-with-300-plants-and-moss-wall-37708407?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
       "outlet": "The Spruce",
-      "count": 7,
+      "count": 4,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 7
+        "HTTP 403 - Cloudflare bot wall": 4
       },
       "sample_urls": [
-        "https://www.thespruce.com/upgrade-living-room-with-20-dollars-12351795",
-        "https://www.thespruce.com/why-poinsettia-is-dropping-leaves-12390094",
-        "https://www.thespruce.com/best-places-to-buy-curtains-4165083"
+        "https://www.thespruce.com/how-to-use-painters-tape-on-a-roller-12363640",
+        "https://www.thespruce.com/how-to-wash-a-heated-blanket-12351887",
+        "https://www.thespruce.com/best-countertop-dishwashers-8698661"
       ]
     },
     {
@@ -82,29 +46,64 @@
         "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 4
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/12/22/realestate/an-alabama-home-no-bigger-than-two-parking-spaces.html",
-        "https://www.nytimes.com/2026/12/23/realestate/sara-story-gramercy-park-home.html",
-        "https://www.nytimes.com/2026/12/23/realestate/homes-for-sale-in-tucson-newport-ky-long-beach-ca.html"
+        "https://www.nytimes.com/2026/12/24/realestate/housing-market-near-nyc.html",
+        "https://www.nytimes.com/2026/12/24/realestate/ireland-christmas-day-house-raffle.html",
+        "https://www.nytimes.com/2026/12/24/realestate/social-disparity-fire-deaths-fema.html"
       ]
     },
     {
-      "outlet": "Martha Stewart",
-      "count": 1,
+      "outlet": "Better Homes & Gardens",
+      "count": 3,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 1
+        "HTTP 403 - Cloudflare bot wall": 3
       },
       "sample_urls": [
-        "https://www.marthastewart.com/best-kitchen-cabinet-paint-colors-12392599"
+        "https://www.bhg.com/home-hardening-trend-12262823",
+        "https://www.bhg.com/best-heated-mattress-pads-6950972",
+        "https://www.bhg.com/houseplant-winter-watering-12262818"
+      ]
+    },
+    {
+      "outlet": "Real Simple",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 2
+      },
+      "sample_urls": [
+        "https://www.realsimple.com/chic-home-upgrades-that-take-almost-no-effort-12353882",
+        "https://www.realsimple.com/can-a-humidifier-make-your-home-warmer-12376142"
+      ]
+    },
+    {
+      "outlet": "Southern Living",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 2
+      },
+      "sample_urls": [
+        "https://www.southernliving.com/things-plug-power-strip-12363785",
+        "https://www.southernliving.com/things-toss-from-junk-drawer-12293128"
       ]
     },
     {
       "outlet": "Cubby",
-      "count": 1,
+      "count": 2,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 2
       },
       "sample_urls": [
-        "https://www.cubbyathome.com/10-best-toothbrushes-for-kids-80005038?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.cubbyathome.com/before-after-vintage-bathroom-jack-and-jill-80053566?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.cubbyathome.com/best-ikea-rugs-80051197?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+      ]
+    },
+    {
+      "outlet": "Luxe Magazine",
+      "count": 1,
+      "reasons": {
+        "ValueError: article body extraction collapsed: 160 chars of 2912 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
+      },
+      "sample_urls": [
+        "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
       ]
     }
   ]
