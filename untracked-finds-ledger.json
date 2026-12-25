@@ -1,9 +1,56 @@
 {
-  "date": "2026-12-24",
-  "generated_utc": "2026-12-24T12:01:09Z",
+  "date": "2026-12-25",
+  "generated_utc": "2026-12-25T11:52:45Z",
   "keep_days": 31,
-  "count": 39,
+  "count": 43,
   "finds": [
+    {
+      "designers": [
+        "Jody Jones"
+      ],
+      "title": "5 Outdated Living Room Trends Designers Don’t Want to See in 2027—and What They Want to See Instead",
+      "url": "https://www.thespruce.com/outdated-living-room-trends-in-2027-12258645",
+      "outlet": "The Spruce",
+      "published": "2026-12-25",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "designers": [
+        "Lauren Saab"
+      ],
+      "title": "10 Dining Room Pieces Designers Say Are Outdated (And What To Use Instead)",
+      "url": "https://www.southernliving.com/dining-room-pieces-that-are-outdated-12293149",
+      "outlet": "Southern Living",
+      "published": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "designers": [
+        "Jessica Dorling",
+        "Lindsay Thornton",
+        "Sophia deDomenico",
+        "Tiffani Baumgart"
+      ],
+      "title": "11 Hidden Home Gems Designers Never Pass Up at Costco",
+      "url": "https://www.housebeautiful.com/shopping/best-stores/a74577876/costco-home-finds-designers-buy/",
+      "outlet": "House Beautiful",
+      "published": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "designers": [
+        "Sophia deDomenico"
+      ],
+      "title": "The 6 Secondhand Home Finds Designers Say Are Actually Worth the Splurge in 2027",
+      "url": "https://www.housebeautiful.com/design-inspiration/a74603704/secondhand-home-finds-worth-splurging/",
+      "outlet": "House Beautiful",
+      "published": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25"
+    },
     {
       "designers": [
         "Gaia Guidi Filippi"

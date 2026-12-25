@@ -1,16 +1,46 @@
 {
-  "date": "2026-12-24",
-  "generated_utc": "2026-12-24T12:01:09Z",
-  "count": 1,
+  "date": "2026-12-25",
+  "generated_utc": "2026-12-25T11:52:45Z",
+  "count": 4,
   "finds": [
     {
       "designers": [
-        "Gaia Guidi Filippi"
+        "Jody Jones"
       ],
-      "title": "If Your Kitchen Cabinets Are Feeling Outdated, Designers Say These 7 Paint Colors May Be to Blame",
-      "url": "https://www.thespruce.com/outdated-kitchen-cabinet-colors-12351784",
+      "title": "5 Outdated Living Room Trends Designers Don’t Want to See in 2027—and What They Want to See Instead",
+      "url": "https://www.thespruce.com/outdated-living-room-trends-in-2027-12258645",
       "outlet": "The Spruce",
-      "published": "2026-12-23"
+      "published": "2026-12-25"
+    },
+    {
+      "designers": [
+        "Sophia deDomenico"
+      ],
+      "title": "The 6 Secondhand Home Finds Designers Say Are Actually Worth the Splurge in 2027",
+      "url": "https://www.housebeautiful.com/design-inspiration/a74603704/secondhand-home-finds-worth-splurging/",
+      "outlet": "House Beautiful",
+      "published": "2026-12-24"
+    },
+    {
+      "designers": [
+        "Sophia deDomenico",
+        "Lindsay Thornton",
+        "Tiffani Baumgart",
+        "Jessica Dorling"
+      ],
+      "title": "11 Hidden Home Gems Designers Never Pass Up at Costco",
+      "url": "https://www.housebeautiful.com/shopping/best-stores/a74577876/costco-home-finds-designers-buy/",
+      "outlet": "House Beautiful",
+      "published": "2026-12-24"
+    },
+    {
+      "designers": [
+        "Lauren Saab"
+      ],
+      "title": "10 Dining Room Pieces Designers Say Are Outdated (And What To Use Instead)",
+      "url": "https://www.southernliving.com/dining-room-pieces-that-are-outdated-12293149",
+      "outlet": "Southern Living",
+      "published": "2026-12-24"
     }
   ]
 }
