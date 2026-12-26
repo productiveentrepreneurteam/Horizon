@@ -1,46 +1,29 @@
 {
-  "date": "2026-12-25",
-  "generated_utc": "2026-12-25T11:52:45Z",
-  "count": 4,
+  "date": "2026-12-26",
+  "generated_utc": "2026-12-26T11:11:05Z",
+  "count": 2,
   "finds": [
     {
       "designers": [
-        "Jody Jones"
+        "Thecla Glueck"
       ],
-      "title": "5 Outdated Living Room Trends Designers Don’t Want to See in 2027—and What They Want to See Instead",
-      "url": "https://www.thespruce.com/outdated-living-room-trends-in-2027-12258645",
-      "outlet": "The Spruce",
+      "title": "Designers Share the Living Room Colors Going Out of Style in 2027 – And What to Use Instead",
+      "url": "https://www.homesandgardens.com/decor/paint/living-room-colors-going-out-of-style-in-2027",
+      "outlet": "Homes & Gardens",
+      "published": "2026-12-26"
+    },
+    {
+      "designers": [
+        "Kristina Lawrence",
+        "Valerie Helgeson",
+        "Dorothy Parker",
+        "Selena Reif",
+        "Kira Young"
+      ],
+      "title": "12 West Elm Finds Interior Designers Actually Buy for Their Own Homes",
+      "url": "https://www.housebeautiful.com/shopping/furniture/a74734534/west-elm-decor-designer-picks/",
+      "outlet": "House Beautiful",
       "published": "2026-12-25"
-    },
-    {
-      "designers": [
-        "Sophia deDomenico"
-      ],
-      "title": "The 6 Secondhand Home Finds Designers Say Are Actually Worth the Splurge in 2027",
-      "url": "https://www.housebeautiful.com/design-inspiration/a74603704/secondhand-home-finds-worth-splurging/",
-      "outlet": "House Beautiful",
-      "published": "2026-12-24"
-    },
-    {
-      "designers": [
-        "Sophia deDomenico",
-        "Lindsay Thornton",
-        "Tiffani Baumgart",
-        "Jessica Dorling"
-      ],
-      "title": "11 Hidden Home Gems Designers Never Pass Up at Costco",
-      "url": "https://www.housebeautiful.com/shopping/best-stores/a74577876/costco-home-finds-designers-buy/",
-      "outlet": "House Beautiful",
-      "published": "2026-12-24"
-    },
-    {
-      "designers": [
-        "Lauren Saab"
-      ],
-      "title": "10 Dining Room Pieces Designers Say Are Outdated (And What To Use Instead)",
-      "url": "https://www.southernliving.com/dining-room-pieces-that-are-outdated-12293149",
-      "outlet": "Southern Living",
-      "published": "2026-12-24"
     }
   ]
 }
