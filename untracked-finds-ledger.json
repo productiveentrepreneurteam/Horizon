@@ -1,9 +1,20 @@
 {
-  "date": "2026-12-26",
-  "generated_utc": "2026-12-26T11:11:05Z",
+  "date": "2026-12-27",
+  "generated_utc": "2026-12-27T11:26:11Z",
   "keep_days": 31,
-  "count": 45,
+  "count": 39,
   "finds": [
+    {
+      "designers": [
+        "Ayten Nadeau"
+      ],
+      "title": "These Once-Outdated Furniture Shapes Are Quietly Making a Comeback—Why Designers Love Them Again",
+      "url": "https://www.thespruce.com/retro-furniture-silhouettes-making-a-comeback-12351913",
+      "outlet": "The Spruce",
+      "published": "2026-12-27",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
     {
       "designers": [
         "Thecla Glueck"
@@ -440,86 +451,6 @@
       "published": "2026-11-27",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-28"
-    },
-    {
-      "designers": [
-        "Ellie Stein"
-      ],
-      "title": "Designers Say These 7 Tile Patterns Are Actually Tacky and Will Date Your Bathroom",
-      "url": "https://www.thespruce.com/tacky-bathroom-tile-patterns-12246785",
-      "outlet": "The Spruce",
-      "published": "2026-11-25",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-26"
-    },
-    {
-      "designers": [
-        "Ayten Nadeau"
-      ],
-      "title": "7 Home Upgrades Southern Designers Say Aren’t Worth The Investment",
-      "url": "https://www.southernliving.com/home-upgrades-not-worth-the-cost-12240235",
-      "outlet": "Southern Living",
-      "published": "2026-11-25",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-26"
-    },
-    {
-      "designers": [
-        "Lauren Saab"
-      ],
-      "title": "5 Entryway Mistakes That Make Your Home Feel Less Inviting",
-      "url": "https://www.southernliving.com/entryway-mistakes-12280174",
-      "outlet": "Southern Living",
-      "published": "2026-11-25",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-26"
-    },
-    {
-      "designers": [
-        "Darci Hether",
-        "Flynne Nathanson",
-        "Jenny Williamson",
-        "Lauren McKay"
-      ],
-      "title": "14 Design Within Reach Finds Designers Say Are Worth Buying for Your Home",
-      "url": "https://www.housebeautiful.com/shopping/furniture/a74531080/what-designers-buy-from-design-within-reach/",
-      "outlet": "House Beautiful",
-      "published": "2026-11-25",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-26"
-    },
-    {
-      "designers": [
-        "Sarah Cole"
-      ],
-      "title": "3 Unexpected Places to Paint Before the Holidays, According to Designers",
-      "url": "https://www.housebeautiful.com/design-inspiration/a74509316/holiday-paint-ideas-unexpected-spots/",
-      "outlet": "House Beautiful",
-      "published": "2026-11-25",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-26"
-    },
-    {
-      "designers": [
-        "Megan Khahil"
-      ],
-      "title": "How to Use Iridescent Tile for a Shimmery Look That Feels Timeless, Not Trendy",
-      "url": "https://www.bhg.com/iridescent-tile-trend-12194449",
-      "outlet": "Better Homes & Gardens",
-      "published": "2026-11-25",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-26"
-    },
-    {
-      "designers": [
-        "Courtney Klinger"
-      ],
-      "title": "A Pennsylvania Colonial Finds New Life After an Unexpected Disaster",
-      "url": "https://ruemag.com/home-tour-2/a-pennsylvania-colonial-finds-new-life-after-an-unexpected-disaster",
-      "outlet": "RUE",
-      "published": "2026-11-25",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-26"
     }
   ]
 }

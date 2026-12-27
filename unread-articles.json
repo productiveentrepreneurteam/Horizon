@@ -1,66 +1,36 @@
 {
-  "date": "2026-12-26",
-  "generated_utc": "2026-12-26T11:11:05Z",
-  "unread_total": 54,
+  "date": "2026-12-27",
+  "generated_utc": "2026-12-27T11:26:11Z",
+  "unread_total": 24,
   "outlets": [
     {
-      "outlet": "Real Simple",
-      "count": 13,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 13
-      },
-      "sample_urls": [
-        "https://www.realsimple.com/paint-tricks-for-dark-hallways-12353915",
-        "https://www.realsimple.com/cozy-bedroom-refresh-for-cold-weather-12353916",
-        "https://www.realsimple.com/outdated-bathroom-tile-styles-that-hurt-home-value-and-4-timeless-alternatives-designers-recommend-12263710"
-      ]
-    },
-    {
-      "outlet": "Southern Living",
-      "count": 13,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 13
-      },
-      "sample_urls": [
-        "https://www.southernliving.com/gifts-pro-organizers-never-keep-12367038",
-        "https://www.southernliving.com/christmas-decorations-you-should-not-store-in-attic-12386760",
-        "https://www.southernliving.com/items-last-longer-plastic-containers-12372929"
-      ]
-    },
-    {
       "outlet": "Wall Street Journal",
-      "count": 9,
-      "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 9
-      },
-      "sample_urls": [
-        "https://www.wsj.com/lifestyle/cars/why-the-year-ahead-in-cars-looks-stranger-than-you-think-37b2b257?mod=rss_lifestyle",
-        "https://www.wsj.com/lifestyle/travel/the-airport-lounge-arms-race-heats-up-with-a-club-as-big-as-a-football-field-b2d5c431?mod=rss_lifestyle",
-        "https://www.wsj.com/business/airlines/holiday-travel-weather-christmas-2026-88fd5adf?mod=rss_lifestyle"
-      ]
-    },
-    {
-      "outlet": "The Spruce",
       "count": 8,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 8
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 8
       },
       "sample_urls": [
-        "https://www.thespruce.com/coffee-table-making-living-room-cluttered-12351906",
-        "https://www.thespruce.com/outdated-living-room-trends-in-2027-12258645",
-        "https://www.thespruce.com/swapping-out-kitchen-hardware-12351905"
+        "https://www.wsj.com/us-news/idaho-potato-drop-new-years-boise-caldwell-6e469591?mod=rss_style",
+        "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_style",
+        "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3?mod=rss_lifestyle"
       ]
     },
     {
-      "outlet": "Better Homes & Gardens",
+      "outlet": "Sunset",
       "count": 7,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 7
+        "ValueError: article body extraction collapsed: 282 chars of 6693 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1,
+        "ValueError: article body extraction collapsed: 299 chars of 7285 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1,
+        "ValueError: article body extraction collapsed: 307 chars of 7048 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1,
+        "ValueError: article body extraction collapsed: 278 chars of 8310 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1,
+        "ValueError: article body extraction collapsed: 338 chars of 7268 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1,
+        "ValueError: article body extraction collapsed: 338 chars of 6977 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1,
+        "ValueError: article body extraction collapsed: 338 chars of 8956 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
       },
       "sample_urls": [
-        "https://www.bhg.com/ways-to-hide-outdoor-trash-cans-12368792",
-        "https://www.bhg.com/furniture-trends-2027-12378190",
-        "https://www.bhg.com/lululemon-winter-sale-december-2026-12383097"
+        "https://sunset.com/home-garden/plants",
+        "https://sunset.com/home-garden/landscaping",
+        "https://sunset.com/home-garden/diy-projects"
       ]
     },
     {
@@ -70,9 +40,50 @@
         "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 3
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/12/26/realestate/lower-rent-for-cut-services.html",
-        "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html",
-        "https://www.nytimes.com/2026/12/25/realestate/choose-your-favorite-home-in-nova-scotia.html"
+        "https://www.nytimes.com/2026/12/25/realestate/inside-coney-islands-lighthouse.html",
+        "https://www.nytimes.com/2026/12/24/realestate/ireland-christmas-day-house-raffle.html",
+        "https://www.nytimes.com/2026/12/26/realestate/lower-rent-for-cut-services.html"
+      ]
+    },
+    {
+      "outlet": "Better Homes & Gardens",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 2
+      },
+      "sample_urls": [
+        "https://www.bhg.com/what-is-your-homebody-type-12389457",
+        "https://www.bhg.com/aldi-christmas-teardown-essentials-12402903"
+      ]
+    },
+    {
+      "outlet": "The Spruce",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 1
+      },
+      "sample_urls": [
+        "https://www.thespruce.com/best-gift-wrap-storage-solutions-6832161"
+      ]
+    },
+    {
+      "outlet": "Real Simple",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 1
+      },
+      "sample_urls": [
+        "https://www.realsimple.com/skirted-sofas-trendy-90s-design-detail-12360910"
+      ]
+    },
+    {
+      "outlet": "Southern Living",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 1
+      },
+      "sample_urls": [
+        "https://www.southernliving.com/things-to-declutter-at-end-of-every-month-12273500"
       ]
     },
     {
