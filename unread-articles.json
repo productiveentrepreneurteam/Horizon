@@ -1,99 +1,109 @@
 {
-  "date": "2026-12-27",
-  "generated_utc": "2026-12-27T11:26:11Z",
-  "unread_total": 24,
+  "date": "2026-12-28",
+  "generated_utc": "2026-12-28T13:30:58Z",
+  "unread_total": 76,
   "outlets": [
     {
-      "outlet": "Wall Street Journal",
-      "count": 8,
+      "outlet": "Southern Living",
+      "count": 23,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 8
+        "HTTP 403 - Cloudflare bot wall": 23
       },
       "sample_urls": [
-        "https://www.wsj.com/us-news/idaho-potato-drop-new-years-boise-caldwell-6e469591?mod=rss_style",
-        "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_style",
-        "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3?mod=rss_lifestyle"
-      ]
-    },
-    {
-      "outlet": "Sunset",
-      "count": 7,
-      "reasons": {
-        "ValueError: article body extraction collapsed: 282 chars of 6693 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1,
-        "ValueError: article body extraction collapsed: 299 chars of 7285 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1,
-        "ValueError: article body extraction collapsed: 307 chars of 7048 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1,
-        "ValueError: article body extraction collapsed: 278 chars of 8310 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1,
-        "ValueError: article body extraction collapsed: 338 chars of 7268 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1,
-        "ValueError: article body extraction collapsed: 338 chars of 6977 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1,
-        "ValueError: article body extraction collapsed: 338 chars of 8956 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
-      },
-      "sample_urls": [
-        "https://sunset.com/home-garden/plants",
-        "https://sunset.com/home-garden/landscaping",
-        "https://sunset.com/home-garden/diy-projects"
-      ]
-    },
-    {
-      "outlet": "New York Times",
-      "count": 3,
-      "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 3
-      },
-      "sample_urls": [
-        "https://www.nytimes.com/2026/12/25/realestate/inside-coney-islands-lighthouse.html",
-        "https://www.nytimes.com/2026/12/24/realestate/ireland-christmas-day-house-raffle.html",
-        "https://www.nytimes.com/2026/12/26/realestate/lower-rent-for-cut-services.html"
-      ]
-    },
-    {
-      "outlet": "Better Homes & Gardens",
-      "count": 2,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 2
-      },
-      "sample_urls": [
-        "https://www.bhg.com/what-is-your-homebody-type-12389457",
-        "https://www.bhg.com/aldi-christmas-teardown-essentials-12402903"
-      ]
-    },
-    {
-      "outlet": "The Spruce",
-      "count": 1,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 1
-      },
-      "sample_urls": [
-        "https://www.thespruce.com/best-gift-wrap-storage-solutions-6832161"
+        "https://www.southernliving.com/splurges-home-builders-regret-12260210",
+        "https://www.southernliving.com/sentimental-things-taking-up-space-12357976",
+        "https://www.southernliving.com/paint-colors-never-bedroom-12417588"
       ]
     },
     {
       "outlet": "Real Simple",
+      "count": 13,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 13
+      },
+      "sample_urls": [
+        "https://www.realsimple.com/mzoimzo-bed-pillows-amazon-december-2026-12407452",
+        "https://www.realsimple.com/joanna-gaines-fixer-upper-chip-bought-a-mansion-sneak-peak-12393949",
+        "https://www.realsimple.com/should-you-run-your-ceiling-fan-in-winter-12353956"
+      ]
+    },
+    {
+      "outlet": "Better Homes & Gardens",
+      "count": 12,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 12
+      },
+      "sample_urls": [
+        "https://www.bhg.com/bedroom-reno-ideas-add-value-12368794",
+        "https://www.bhg.com/how-often-replace-carpet-11820104",
+        "https://www.bhg.com/best-end-of-year-outdoor-furniture-deals-december-2026-12386868"
+      ]
+    },
+    {
+      "outlet": "The Spruce",
+      "count": 11,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 11
+      },
+      "sample_urls": [
+        "https://www.thespruce.com/what-is-fredagsmys-12379323",
+        "https://www.thespruce.com/exterior-renovation-projects-to-skip-12351928",
+        "https://www.thespruce.com/how-to-keep-deer-away-from-bird-feeder-12351936"
+      ]
+    },
+    {
+      "outlet": "Wall Street Journal",
+      "count": 9,
+      "reasons": {
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 9
+      },
+      "sample_urls": [
+        "https://www.wsj.com/style/best-monday-morning-routines-inspiration-800d4f6a?mod=rss_style",
+        "https://www.wsj.com/real-estate/americans-are-commuting-longer-for-far-flung-houses-they-can-afford-45a31fd8?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/world/americas/mexicos-drug-lords-nicknames-el-chapo-64813307?mod=rss_style"
+      ]
+    },
+    {
+      "outlet": "Apartment Therapy",
+      "count": 4,
+      "reasons": {
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 4
+      },
+      "sample_urls": [
+        "https://www.apartmenttherapy.com/best-tested-affordable-sofas-37434244?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/multi-purpose-murphy-bed-ba-37708432?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/victorian-pediment-trim-interior-design-37707502?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+      ]
+    },
+    {
+      "outlet": "New York Times",
+      "count": 2,
+      "reasons": {
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 2
+      },
+      "sample_urls": [
+        "https://www.nytimes.com/2026/12/28/realestate/an-upstate-new-york-home-designed-as-a-tribute-to-a-relationship.html",
+        "https://www.nytimes.com/2026/12/28/realestate/threes-company-for-a-trio-of-actors-in-windsor-terrace.html"
+      ]
+    },
+    {
+      "outlet": "Martha Stewart",
       "count": 1,
       "reasons": {
         "HTTP 403 - Cloudflare bot wall": 1
       },
       "sample_urls": [
-        "https://www.realsimple.com/skirted-sofas-trendy-90s-design-detail-12360910"
+        "https://www.marthastewart.com/little-greene-paint-color-trends-2027-12323365"
       ]
     },
     {
-      "outlet": "Southern Living",
+      "outlet": "Cubby",
       "count": 1,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 1
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
       },
       "sample_urls": [
-        "https://www.southernliving.com/things-to-declutter-at-end-of-every-month-12273500"
-      ]
-    },
-    {
-      "outlet": "Luxe Magazine",
-      "count": 1,
-      "reasons": {
-        "ValueError: article body extraction collapsed: 160 chars of 2923 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
-      },
-      "sample_urls": [
-        "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
+        "https://www.cubbyathome.com/blanket-storage-curtain-rod-80053648?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     }
   ]
