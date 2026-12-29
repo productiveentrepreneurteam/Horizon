@@ -1,78 +1,54 @@
 {
-  "date": "2026-12-28",
-  "generated_utc": "2026-12-28T13:30:58Z",
-  "unread_total": 76,
+  "date": "2026-12-29",
+  "generated_utc": "2026-12-29T02:03:34Z",
+  "unread_total": 26,
   "outlets": [
     {
       "outlet": "Southern Living",
-      "count": 23,
+      "count": 7,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 23
+        "HTTP 403 - Cloudflare bot wall": 7
       },
       "sample_urls": [
-        "https://www.southernliving.com/splurges-home-builders-regret-12260210",
-        "https://www.southernliving.com/sentimental-things-taking-up-space-12357976",
-        "https://www.southernliving.com/paint-colors-never-bedroom-12417588"
-      ]
-    },
-    {
-      "outlet": "Real Simple",
-      "count": 13,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 13
-      },
-      "sample_urls": [
-        "https://www.realsimple.com/mzoimzo-bed-pillows-amazon-december-2026-12407452",
-        "https://www.realsimple.com/joanna-gaines-fixer-upper-chip-bought-a-mansion-sneak-peak-12393949",
-        "https://www.realsimple.com/should-you-run-your-ceiling-fan-in-winter-12353956"
-      ]
-    },
-    {
-      "outlet": "Better Homes & Gardens",
-      "count": 12,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 12
-      },
-      "sample_urls": [
-        "https://www.bhg.com/bedroom-reno-ideas-add-value-12368794",
-        "https://www.bhg.com/how-often-replace-carpet-11820104",
-        "https://www.bhg.com/best-end-of-year-outdoor-furniture-deals-december-2026-12386868"
-      ]
-    },
-    {
-      "outlet": "The Spruce",
-      "count": 11,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 11
-      },
-      "sample_urls": [
-        "https://www.thespruce.com/what-is-fredagsmys-12379323",
-        "https://www.thespruce.com/exterior-renovation-projects-to-skip-12351928",
-        "https://www.thespruce.com/how-to-keep-deer-away-from-bird-feeder-12351936"
+        "https://www.southernliving.com/2027-thrift-trends-12367053",
+        "https://www.southernliving.com/vintage-desk-calendars-are-trending-12001041",
+        "https://www.southernliving.com/small-bedroom-feel-spacious-12425210"
       ]
     },
     {
       "outlet": "Wall Street Journal",
-      "count": 9,
+      "count": 7,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 9
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 7
       },
       "sample_urls": [
-        "https://www.wsj.com/style/best-monday-morning-routines-inspiration-800d4f6a?mod=rss_style",
-        "https://www.wsj.com/real-estate/americans-are-commuting-longer-for-far-flung-houses-they-can-afford-45a31fd8?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/world/americas/mexicos-drug-lords-nicknames-el-chapo-64813307?mod=rss_style"
+        "https://www.wsj.com/us-news/law/fortunetelling-is-a-crime-in-pennsylvania-a-shopkeeper-is-fighting-back-498a34aa?mod=rss_style",
+        "https://www.wsj.com/opinion/canadas-death-wish-comes-true-54c748ac?mod=rss_lifestyle",
+        "https://www.wsj.com/opinion/resolve-to-encourage-others-a711b038?mod=rss_lifestyle"
       ]
     },
     {
-      "outlet": "Apartment Therapy",
-      "count": 4,
+      "outlet": "Better Homes & Gardens",
+      "count": 5,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 4
+        "HTTP 403 - Cloudflare bot wall": 5
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/best-tested-affordable-sofas-37434244?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/multi-purpose-murphy-bed-ba-37708432?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/victorian-pediment-trim-interior-design-37707502?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.bhg.com/is-open-concept-going-away-12262856",
+        "https://www.bhg.com/bhg-x-walmart-cozy-winter-home-decor-december-2026-12289659",
+        "https://www.bhg.com/items-dont-wash-every-wear-11840522"
+      ]
+    },
+    {
+      "outlet": "Real Simple",
+      "count": 3,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 3
+      },
+      "sample_urls": [
+        "https://www.realsimple.com/home-organizing/best-cooling-fans",
+        "https://www.realsimple.com/should-you-run-your-ceiling-fan-in-winter-12353956",
+        "https://www.realsimple.com/word-of-the-year-instead-of-new-years-resolutions-12385930"
       ]
     },
     {
@@ -87,23 +63,23 @@
       ]
     },
     {
-      "outlet": "Martha Stewart",
+      "outlet": "Luxe Magazine",
+      "count": 1,
+      "reasons": {
+        "ValueError: article body extraction collapsed: 160 chars of 2923 survived. The page was not read, so no conclusion about designers can be drawn from it. - fetched, but the article body could not be extracted": 1
+      },
+      "sample_urls": [
+        "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
+      ]
+    },
+    {
+      "outlet": "The Spruce",
       "count": 1,
       "reasons": {
         "HTTP 403 - Cloudflare bot wall": 1
       },
       "sample_urls": [
-        "https://www.marthastewart.com/little-greene-paint-color-trends-2027-12323365"
-      ]
-    },
-    {
-      "outlet": "Cubby",
-      "count": 1,
-      "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
-      },
-      "sample_urls": [
-        "https://www.cubbyathome.com/blanket-storage-curtain-rod-80053648?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.thespruce.com/how-to-clean-your-bathroom-with-pine-sol-12351938"
       ]
     }
   ]

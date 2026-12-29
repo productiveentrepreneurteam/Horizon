@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-28",
-  "generated_utc": "2026-12-28T13:30:58Z",
+  "date": "2026-12-29",
+  "generated_utc": "2026-12-29T02:03:34Z",
   "keep_days": 31,
-  "count": 40,
+  "count": 37,
   "finds": [
     {
       "designers": [
@@ -425,43 +425,6 @@
       "published": "2026-11-28",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-29"
-    },
-    {
-      "designers": [
-        "Kirsten Conner",
-        "Mary Beth Christopher",
-        "Sarah Cole"
-      ],
-      "title": "How Make a Couch in Front of a Window Look Stylish",
-      "url": "https://www.thespruce.com/couch-in-front-of-window-5225254",
-      "outlet": "The Spruce",
-      "published": "2026-11-27",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
-    },
-    {
-      "designers": [
-        "Ayten Nadeau"
-      ],
-      "title": "8 Design Mistakes That Make Your Kitchen Feel Smaller Than It Is",
-      "url": "https://www.southernliving.com/things-making-kitchen-feel-smaller-12273062",
-      "outlet": "Southern Living",
-      "published": "2026-11-27",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
-    },
-    {
-      "designers": [
-        "Amanda Sinistaj",
-        "Lauren Saab",
-        "Thecla Glueck"
-      ],
-      "title": "7 Small Living Room Tricks Designers Rely On for a More Spacious, Stylish Home",
-      "url": "https://www.realsimple.com/small-living-room-tricks-for-more-style-and-space-12247840",
-      "outlet": "Real Simple",
-      "published": "2026-11-27",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28"
     }
   ]
 }
