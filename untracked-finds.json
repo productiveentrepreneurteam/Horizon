@@ -1,6 +1,27 @@
 {
-  "date": "2026-12-29",
-  "generated_utc": "2026-12-29T02:03:34Z",
-  "count": 0,
-  "finds": []
+  "date": "2026-12-30",
+  "generated_utc": "2026-12-30T12:18:16Z",
+  "count": 2,
+  "finds": [
+    {
+      "designers": [
+        "Hallie Malitsky",
+        "Amy Peltier"
+      ],
+      "title": "Designers Swear By These \"Enigmatic\" Paint Colors for Adding Depth to Any Room",
+      "url": "https://www.housebeautiful.com/room-decorating/colors/a74629806/enigmatic-paint-colors-designers-love/",
+      "outlet": "House Beautiful",
+      "published": "2026-12-29"
+    },
+    {
+      "designers": [
+        "Sophia deDomenico",
+        "Hallie Malitsky"
+      ],
+      "title": "How to Shop for Antiques and Vintage in Your 20s, 30s, and 40s, According to Designers",
+      "url": "https://www.veranda.com/decorating-ideas/advice-from-designers/a74722483/how-to-shop-for-antiques-vintage-in-20s-30s-40s/",
+      "outlet": "Veranda",
+      "published": "2026-12-29"
+    }
+  ]
 }

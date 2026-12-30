@@ -1,65 +1,122 @@
 {
-  "date": "2026-12-29",
-  "generated_utc": "2026-12-29T02:03:34Z",
-  "unread_total": 26,
+  "date": "2026-12-30",
+  "generated_utc": "2026-12-30T12:18:16Z",
+  "unread_total": 49,
   "outlets": [
     {
-      "outlet": "Southern Living",
-      "count": 7,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 7
-      },
-      "sample_urls": [
-        "https://www.southernliving.com/2027-thrift-trends-12367053",
-        "https://www.southernliving.com/vintage-desk-calendars-are-trending-12001041",
-        "https://www.southernliving.com/small-bedroom-feel-spacious-12425210"
-      ]
-    },
-    {
       "outlet": "Wall Street Journal",
-      "count": 7,
+      "count": 11,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 7
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 11
       },
       "sample_urls": [
-        "https://www.wsj.com/us-news/law/fortunetelling-is-a-crime-in-pennsylvania-a-shopkeeper-is-fighting-back-498a34aa?mod=rss_style",
-        "https://www.wsj.com/opinion/canadas-death-wish-comes-true-54c748ac?mod=rss_lifestyle",
-        "https://www.wsj.com/opinion/resolve-to-encourage-others-a711b038?mod=rss_lifestyle"
+        "https://www.wsj.com/arts-culture/music/the-year-concert-behavior-went-completely-off-the-rails-8a07073c?mod=rss_style",
+        "https://www.wsj.com/lifestyle/relationships/is-gentle-parenting-on-its-way-out-wsj-readers-respond-cbb480fd?mod=rss_lifestyle",
+        "https://www.wsj.com/opinion/what-will-2027-bring-students-make-their-predictions-0d952b81?mod=rss_lifestyle"
       ]
     },
     {
-      "outlet": "Better Homes & Gardens",
+      "outlet": "Southern Living",
+      "count": 8,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 8
+      },
+      "sample_urls": [
+        "https://www.southernliving.com/refresh-room-home-stagers-12428632",
+        "https://www.southernliving.com/things-keep-out-of-bedroom-12358029",
+        "https://www.southernliving.com/how-to-ditch-gifts-12135071"
+      ]
+    },
+    {
+      "outlet": "Apartment Therapy",
+      "count": 6,
+      "reasons": {
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 6
+      },
+      "sample_urls": [
+        "https://www.apartmenttherapy.com/80-20-rule-holiday-entertaining-37697536?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/cozy-earth-luxe-bath-towel-review-ll-37418979?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/most-popular-furniture-of-2026-37708071?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+      ]
+    },
+    {
+      "outlet": "Real Simple",
       "count": 5,
       "reasons": {
         "HTTP 403 - Cloudflare bot wall": 5
       },
       "sample_urls": [
-        "https://www.bhg.com/is-open-concept-going-away-12262856",
-        "https://www.bhg.com/bhg-x-walmart-cozy-winter-home-decor-december-2026-12289659",
-        "https://www.bhg.com/items-dont-wash-every-wear-11840522"
+        "https://www.realsimple.com/fabrics-that-make-room-look-more-expensive-12290257",
+        "https://www.realsimple.com/interior-designer-predicted-2027-home-trends-december-2026-12406981",
+        "https://www.realsimple.com/how-to-fix-a-squeaky-door-12353970"
       ]
     },
     {
-      "outlet": "Real Simple",
-      "count": 3,
+      "outlet": "The Spruce",
+      "count": 4,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 3
+        "HTTP 403 - Cloudflare bot wall": 4
       },
       "sample_urls": [
-        "https://www.realsimple.com/home-organizing/best-cooling-fans",
-        "https://www.realsimple.com/should-you-run-your-ceiling-fan-in-winter-12353956",
-        "https://www.realsimple.com/word-of-the-year-instead-of-new-years-resolutions-12385930"
+        "https://www.thespruce.com/how-birdhouses-help-birds-in-winter-12280446",
+        "https://www.thespruce.com/things-to-clean-every-wednesday-12394105",
+        "https://www.thespruce.com/minimalists-top-decluttering-tips-12351950"
+      ]
+    },
+    {
+      "outlet": "Better Homes & Gardens",
+      "count": 4,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 4
+      },
+      "sample_urls": [
+        "https://www.bhg.com/new-year-refreshes-12383647",
+        "https://www.bhg.com/packing-party-rule-for-decluttering-closet-12010346",
+        "https://www.bhg.com/best-end-of-year-outdoor-furniture-deals-december-2026-12386868"
       ]
     },
     {
       "outlet": "New York Times",
-      "count": 2,
+      "count": 4,
       "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 2
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 4
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/12/28/realestate/an-upstate-new-york-home-designed-as-a-tribute-to-a-relationship.html",
+        "https://www.nytimes.com/2026/12/30/realestate/which-500000-home-would-you-choose.html",
+        "https://www.nytimes.com/2026/12/30/realestate/luxury-residential-developers-celebrity-partnerships.html",
         "https://www.nytimes.com/2026/12/28/realestate/threes-company-for-a-trio-of-actors-in-windsor-terrace.html"
+      ]
+    },
+    {
+      "outlet": "Kitchen Bath Design",
+      "count": 4,
+      "reasons": {
+        "HTTP 520 - HTTP 520": 4
+      },
+      "sample_urls": [
+        "https://www.kitchenbathdesign.com/report-spotlights-acute-shortage-of-skilled-trades-workers/",
+        "https://www.kitchenbathdesign.com/k-shaped-dynamic-seen-impacting-u-s-housing-market/",
+        "https://www.kitchenbathdesign.com/whole-home-projects-reshaping-designers-roles-study-finds/"
+      ]
+    },
+    {
+      "outlet": "Martha Stewart",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 1
+      },
+      "sample_urls": [
+        "https://www.marthastewart.com/antique-furniture-designers-buy-estate-sales-12412915"
+      ]
+    },
+    {
+      "outlet": "Cubby",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
+      },
+      "sample_urls": [
+        "https://www.cubbyathome.com/top-products-of-2026-80053737?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
@@ -70,16 +127,6 @@
       },
       "sample_urls": [
         "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
-      ]
-    },
-    {
-      "outlet": "The Spruce",
-      "count": 1,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 1
-      },
-      "sample_urls": [
-        "https://www.thespruce.com/how-to-clean-your-bathroom-with-pine-sol-12351938"
       ]
     }
   ]
