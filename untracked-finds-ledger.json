@@ -1,9 +1,40 @@
 {
-  "date": "2026-12-30",
-  "generated_utc": "2026-12-30T12:18:16Z",
+  "date": "2026-12-31",
+  "generated_utc": "2026-12-31T12:42:24Z",
   "keep_days": 31,
-  "count": 38,
+  "count": 40,
   "finds": [
+    {
+      "designers": [
+        "Kira Young"
+      ],
+      "title": "Designers Say This Well-Intentioned Decorating Mistake Is Ruining Your Cozy Aesthetic",
+      "url": "https://www.realsimple.com/design-mistake-ruining-cozy-aesthetic-12315782",
+      "outlet": "Real Simple",
+      "published": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31"
+    },
+    {
+      "designers": [
+        "Courtney B Smith",
+        "Diane Luna",
+        "Dorothy Parker",
+        "Joelle Nesen",
+        "Kira Young",
+        "Kristin Kostamo-McNeil",
+        "Kristina Lawrence",
+        "Peggy Haddad",
+        "Sarah Crawford",
+        "Selena Reif"
+      ],
+      "title": "These Will Be the Biggest Design Trends of 2027",
+      "url": "https://sunset.com/home-garden/design/design-trends-2027",
+      "outlet": "Sunset",
+      "published": "2026-12-30",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31"
+    },
     {
       "designers": [
         "Hallie Malitsky",
