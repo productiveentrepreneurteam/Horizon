@@ -1,30 +1,18 @@
 {
-  "date": "2026-12-31",
-  "generated_utc": "2026-12-31T12:42:24Z",
-  "unread_total": 36,
+  "date": "2027-01-01",
+  "generated_utc": "2027-01-01T13:10:22Z",
+  "unread_total": 32,
   "outlets": [
     {
       "outlet": "Wall Street Journal",
-      "count": 9,
+      "count": 11,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 9
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 11
       },
       "sample_urls": [
-        "https://www.wsj.com/real-estate/luxury-homes/westchester-county-condo-market-e7531fdf?mod=LatestNewsRealEstate",
-        "https://www.wsj.com/business/what-happens-when-executives-say-what-they-really-think-about-their-customers-0e48e664?mod=rss_lifestyle",
-        "https://www.wsj.com/opinion/new-york-scaffold-law-liability-congress-building-costs-59095dc3?mod=LatestNewsRealEstate"
-      ]
-    },
-    {
-      "outlet": "Apartment Therapy",
-      "count": 7,
-      "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 7
-      },
-      "sample_urls": [
-        "https://www.apartmenttherapy.com/brooklyn-kitchen-earthy-english-aesthetic-ba-37708685?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/scalloped-shower-curtain-amazon-sale-37703544?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/design-directors-art-filled-nyc-apartment-37701416?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.wsj.com/lifestyle/randomization-resolution-new-years-97ebc64a?mod=rss_lifestyle",
+        "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_lifestyle",
+        "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=LatestNewsRealEstate"
       ]
     },
     {
@@ -34,45 +22,45 @@
         "HTTP 403 - Cloudflare bot wall": 4
       },
       "sample_urls": [
-        "https://www.thespruce.com/well-designed-room-formula-12371318",
-        "https://www.thespruce.com/best-bamboo-sheets-4154330",
-        "https://www.thespruce.com/things-you-forgot-to-clean-this-year-12381906"
+        "https://www.thespruce.com/best-thermostat-setting-for-staying-warm-12371324",
+        "https://www.thespruce.com/vegetables-to-plant-in-january-12378421",
+        "https://www.thespruce.com/do-you-need-to-shovel-a-deck-12371323"
       ]
     },
     {
-      "outlet": "Kitchen Bath Design",
+      "outlet": "Apartment Therapy",
       "count": 4,
       "reasons": {
-        "HTTP 520 - HTTP 520": 4
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 4
       },
       "sample_urls": [
-        "https://www.kitchenbathdesign.com/nkba-reverses-course-rolling-back-dues-increase-for-some-members/",
-        "https://www.kitchenbathdesign.com/cabinet-suppliers-warn-against-delay-on-imposing-tariffs/",
-        "https://www.kitchenbathdesign.com/neolith-restructuring-aimed-at-global-expansion/"
+        "https://www.apartmenttherapy.com/farrow-and-ball-brinjal-bathroom-ba-37708396?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/page-turner-sitting-room-makeover-37708788?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+        "https://www.apartmenttherapy.com/parisian-inspired-kitchen-paint-makeover-ba-37708767?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     },
     {
-      "outlet": "Real Simple",
-      "count": 3,
+      "outlet": "Southern Living",
+      "count": 4,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 3
+        "HTTP 403 - Cloudflare bot wall": 4
       },
       "sample_urls": [
-        "https://www.realsimple.com/home-organizing/best-space-heaters",
-        "https://www.realsimple.com/amazon-winter-proof-entryway-finds-january-2027-12358031",
-        "https://www.realsimple.com/quince-home-decor-new-arrivals-writer-picks-december-2026-12425212"
+        "https://www.southernliving.com/outdated-home-features-making-a-comeback-12358052",
+        "https://www.southernliving.com/when-to-use-fireplace-instead-of-central-heat-12263940",
+        "https://www.southernliving.com/how-to-clean-mold-mildew-caulk-12372945"
       ]
     },
     {
       "outlet": "New York Times",
-      "count": 3,
+      "count": 4,
       "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 3
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 4
       },
       "sample_urls": [
-        "https://www.nytimes.com/2026/12/31/realestate/homes-for-sale-in-manhattan-and-queens.html",
-        "https://www.nytimes.com/2026/12/31/realestate/housing-market-near-nyc.html",
-        "https://www.nytimes.com/2026/12/30/realestate/luxury-residential-developers-celebrity-partnerships.html"
+        "https://www.nytimes.com/2027/01/01/realestate/caribbean-homes-nevis-tortola.html",
+        "https://www.nytimes.com/2027/01/01/realestate/easy-home-decor-upgrades.html",
+        "https://www.nytimes.com/2026/12/31/realestate/housing-market-near-nyc.html"
       ]
     },
     {
@@ -82,28 +70,8 @@
         "HTTP 403 - Cloudflare bot wall": 2
       },
       "sample_urls": [
-        "https://www.bhg.com/seeds-to-start-outdoors-in-winter-12262871",
-        "https://www.bhg.com/homebody-book-picks-12403937"
-      ]
-    },
-    {
-      "outlet": "Martha Stewart",
-      "count": 1,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 1
-      },
-      "sample_urls": [
-        "https://www.marthastewart.com/shouwld-you-heat-basement-in-winter-12290496"
-      ]
-    },
-    {
-      "outlet": "Southern Living",
-      "count": 1,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 1
-      },
-      "sample_urls": [
-        "https://www.southernliving.com/where-do-ants-go-in-winter-12357832"
+        "https://www.bhg.com/what-to-do-old-pillows-11892069",
+        "https://www.bhg.com/ways-to-reuse-tea-bags-around-home-11953125"
       ]
     },
     {
@@ -117,13 +85,23 @@
       ]
     },
     {
+      "outlet": "Real Simple",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 1
+      },
+      "sample_urls": [
+        "https://www.realsimple.com/design-mistakes-making-your-bathroom-look-dirty-12354000"
+      ]
+    },
+    {
       "outlet": "Cubby",
       "count": 1,
       "reasons": {
         "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
       },
       "sample_urls": [
-        "https://www.cubbyathome.com/laundry-tip-overnight-guests-80053662?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+        "https://www.cubbyathome.com/best-diaper-pails-80053700?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     }
   ]

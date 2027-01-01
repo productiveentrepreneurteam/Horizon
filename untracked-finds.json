@@ -1,34 +1,46 @@
 {
-  "date": "2026-12-31",
-  "generated_utc": "2026-12-31T12:42:24Z",
-  "count": 2,
+  "date": "2027-01-01",
+  "generated_utc": "2027-01-01T13:10:22Z",
+  "count": 4,
   "finds": [
     {
       "designers": [
-        "Kira Young"
+        "Peggy Haddad",
+        "Jody Jones"
       ],
-      "title": "Designers Say This Well-Intentioned Decorating Mistake Is Ruining Your Cozy Aesthetic",
-      "url": "https://www.realsimple.com/design-mistake-ruining-cozy-aesthetic-12315782",
-      "outlet": "Real Simple",
-      "published": "2026-12-30"
+      "title": "Give Your Home a More Put-Together Look With These 6 Designer-Recommended Organizers",
+      "url": "https://www.thespruce.com/common-organizers-that-make-your-home-look-good-12371322",
+      "outlet": "The Spruce",
+      "published": "2026-12-31"
     },
     {
       "designers": [
-        "Kristin Kostamo-McNeil",
-        "Kristina Lawrence",
-        "Courtney B Smith",
-        "Sarah Crawford",
-        "Dorothy Parker",
-        "Joelle Nesen",
-        "Peggy Haddad",
-        "Selena Reif",
-        "Kira Young",
-        "Diane Luna"
+        "Nureed Saeed"
       ],
-      "title": "These Will Be the Biggest Design Trends of 2027",
-      "url": "https://sunset.com/home-garden/design/design-trends-2027",
-      "outlet": "Sunset",
-      "published": "2026-12-30"
+      "title": "5 Hidden Clues That You’ve Found High-Quality Secondhand Furniture",
+      "url": "https://www.bhg.com/secondhand-furniture-quality-details-12363270",
+      "outlet": "Better Homes & Gardens",
+      "published": "2026-12-31"
+    },
+    {
+      "designers": [
+        "Melissa Fields",
+        "Sarah Storms"
+      ],
+      "title": "These 5 Benjamin Moore Colors Are the Secret to a Warmer, Cozier Home",
+      "url": "https://www.realsimple.com/benjamin-moore-paint-colors-that-make-a-home-feel-warmer-12352450",
+      "outlet": "Real Simple",
+      "published": "2026-12-31"
+    },
+    {
+      "designers": [
+        "Bridget Tiek",
+        "TIEK BYDAY"
+      ],
+      "title": "10 Unforgettable Home Tours That Showcased the Best Design Trends of 2026",
+      "url": "https://www.housebeautiful.com/design-inspiration/house-tours/a74710359/2026-design-trends-home-tours/",
+      "outlet": "House Beautiful",
+      "published": "2026-12-31"
     }
   ]
 }
