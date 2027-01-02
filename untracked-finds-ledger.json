@@ -1,9 +1,37 @@
 {
-  "date": "2027-01-01",
-  "generated_utc": "2027-01-01T13:10:22Z",
+  "date": "2027-01-02",
+  "generated_utc": "2027-01-02T11:42:55Z",
   "keep_days": 31,
-  "count": 43,
+  "count": 41,
   "finds": [
+    {
+      "designers": [
+        "Sarah Bowman"
+      ],
+      "title": "8 Rules Interior Designers Always Follow When Shopping For Antiques Online",
+      "url": "https://www.southernliving.com/rules-antiquing-online-12390792",
+      "outlet": "Southern Living",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02"
+    },
+    {
+      "designers": [
+        "Bridget Tiek",
+        "Caroline Kopp",
+        "Colleen Simonds",
+        "Jessica Dorling",
+        "Sarah Storms",
+        "Selena Reif",
+        "TIEK BYDAY"
+      ],
+      "title": "11 Designers Share the Home Resolutions They’re Making for 2027",
+      "url": "https://www.housebeautiful.com/design-inspiration/a74494605/home-resolutions-designer-tips/",
+      "outlet": "House Beautiful",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02"
+    },
     {
       "designers": [
         "Jody Jones",
@@ -456,54 +484,6 @@
       "published": "2026-12-02",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-03"
-    },
-    {
-      "designers": [
-        "Reanna Channer"
-      ],
-      "title": "This Is the Best Way to Get More Natural Light in Your Home as Days Get Shorter, According to Designers",
-      "url": "https://www.thespruce.com/how-to-increase-natural-light-in-home-12258197",
-      "outlet": "The Spruce",
-      "published": "2026-12-01",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "designers": [
-        "Amy Kartheiser"
-      ],
-      "title": "The 9 Best Blackout Shades to Keep Your Room Dark, According to Testing",
-      "url": "https://www.bhg.com/best-blackout-shades-7112286",
-      "outlet": "Better Homes & Gardens",
-      "published": "2026-12-01",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "designers": [
-        "Courtney B Smith",
-        "Diane Luna",
-        "Kira Young",
-        "Sophia deDomenico",
-        "Thecla Glueck"
-      ],
-      "title": "The Common Holiday Decorating Mistakes Designers Want You to Avoid",
-      "url": "https://sunset.com/home-garden/design/holiday-decorating-mistakes",
-      "outlet": "Sunset",
-      "published": "2026-12-01",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "designers": [
-        "Amy Peltier"
-      ],
-      "title": "21 designer-curated gifts for the client who loves a fresh take on tradition",
-      "url": "https://businessofhome.com/articles/21-designer-curated-gifts-for-the-client-who-loves-a-fresh-take-on-tradition.html",
-      "outlet": "Business of Home",
-      "published": "2026-12-01",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02"
     }
   ]
 }

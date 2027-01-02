@@ -1,46 +1,31 @@
 {
-  "date": "2027-01-01",
-  "generated_utc": "2027-01-01T13:10:22Z",
-  "count": 4,
+  "date": "2027-01-02",
+  "generated_utc": "2027-01-02T11:42:55Z",
+  "count": 2,
   "finds": [
     {
       "designers": [
-        "Peggy Haddad",
-        "Jody Jones"
-      ],
-      "title": "Give Your Home a More Put-Together Look With These 6 Designer-Recommended Organizers",
-      "url": "https://www.thespruce.com/common-organizers-that-make-your-home-look-good-12371322",
-      "outlet": "The Spruce",
-      "published": "2026-12-31"
-    },
-    {
-      "designers": [
-        "Nureed Saeed"
-      ],
-      "title": "5 Hidden Clues That You’ve Found High-Quality Secondhand Furniture",
-      "url": "https://www.bhg.com/secondhand-furniture-quality-details-12363270",
-      "outlet": "Better Homes & Gardens",
-      "published": "2026-12-31"
-    },
-    {
-      "designers": [
-        "Melissa Fields",
-        "Sarah Storms"
-      ],
-      "title": "These 5 Benjamin Moore Colors Are the Secret to a Warmer, Cozier Home",
-      "url": "https://www.realsimple.com/benjamin-moore-paint-colors-that-make-a-home-feel-warmer-12352450",
-      "outlet": "Real Simple",
-      "published": "2026-12-31"
-    },
-    {
-      "designers": [
+        "Colleen Simonds",
+        "Jessica Dorling",
+        "Caroline Kopp",
+        "Sarah Storms",
         "Bridget Tiek",
+        "Selena Reif",
         "TIEK BYDAY"
       ],
-      "title": "10 Unforgettable Home Tours That Showcased the Best Design Trends of 2026",
-      "url": "https://www.housebeautiful.com/design-inspiration/house-tours/a74710359/2026-design-trends-home-tours/",
+      "title": "11 Designers Share the Home Resolutions They’re Making for 2027",
+      "url": "https://www.housebeautiful.com/design-inspiration/a74494605/home-resolutions-designer-tips/",
       "outlet": "House Beautiful",
-      "published": "2026-12-31"
+      "published": "2027-01-01"
+    },
+    {
+      "designers": [
+        "Sarah Bowman"
+      ],
+      "title": "8 Rules Interior Designers Always Follow When Shopping For Antiques Online",
+      "url": "https://www.southernliving.com/rules-antiquing-online-12390792",
+      "outlet": "Southern Living",
+      "published": "2027-01-01"
     }
   ]
 }

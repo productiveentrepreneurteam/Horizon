@@ -1,77 +1,86 @@
 {
-  "date": "2027-01-01",
-  "generated_utc": "2027-01-01T13:10:22Z",
-  "unread_total": 32,
+  "date": "2027-01-02",
+  "generated_utc": "2027-01-02T11:42:55Z",
+  "unread_total": 41,
   "outlets": [
     {
-      "outlet": "Wall Street Journal",
-      "count": 11,
+      "outlet": "Southern Living",
+      "count": 15,
       "reasons": {
-        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 11
+        "HTTP 403 - Cloudflare bot wall": 15
       },
       "sample_urls": [
-        "https://www.wsj.com/lifestyle/randomization-resolution-new-years-97ebc64a?mod=rss_lifestyle",
-        "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_lifestyle",
-        "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85?mod=LatestNewsRealEstate"
+        "https://www.southernliving.com/2027-window-treatment-trends-12279055",
+        "https://www.southernliving.com/how-to-make-home-cozy-after-christmas-12434642",
+        "https://www.southernliving.com/design-resolutions-12426542"
       ]
     },
     {
       "outlet": "The Spruce",
-      "count": 4,
+      "count": 8,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 4
+        "HTTP 403 - Cloudflare bot wall": 8
       },
       "sample_urls": [
-        "https://www.thespruce.com/best-thermostat-setting-for-staying-warm-12371324",
-        "https://www.thespruce.com/vegetables-to-plant-in-january-12378421",
-        "https://www.thespruce.com/do-you-need-to-shovel-a-deck-12371323"
+        "https://www.thespruce.com/how-to-settle-household-thermostat-disputes-12356240",
+        "https://www.thespruce.com/what-does-christmas-cactus-need-in-january-12378427",
+        "https://www.thespruce.com/simple-design-trick-to-transform-a-space-12378426"
       ]
     },
     {
-      "outlet": "Apartment Therapy",
-      "count": 4,
+      "outlet": "Wall Street Journal",
+      "count": 6,
       "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 4
+        "HTTP 401 - DataDome bot wall (JS/captcha challenge)": 6
       },
       "sample_urls": [
-        "https://www.apartmenttherapy.com/farrow-and-ball-brinjal-bathroom-ba-37708396?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/page-turner-sitting-room-makeover-37708788?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-        "https://www.apartmenttherapy.com/parisian-inspired-kitchen-paint-makeover-ba-37708767?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
-      ]
-    },
-    {
-      "outlet": "Southern Living",
-      "count": 4,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 4
-      },
-      "sample_urls": [
-        "https://www.southernliving.com/outdated-home-features-making-a-comeback-12358052",
-        "https://www.southernliving.com/when-to-use-fireplace-instead-of-central-heat-12263940",
-        "https://www.southernliving.com/how-to-clean-mold-mildew-caulk-12372945"
-      ]
-    },
-    {
-      "outlet": "New York Times",
-      "count": 4,
-      "reasons": {
-        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 4
-      },
-      "sample_urls": [
-        "https://www.nytimes.com/2027/01/01/realestate/caribbean-homes-nevis-tortola.html",
-        "https://www.nytimes.com/2027/01/01/realestate/easy-home-decor-upgrades.html",
-        "https://www.nytimes.com/2026/12/31/realestate/housing-market-near-nyc.html"
+        "https://www.wsj.com/real-estate/booms-busts-and-bidding-wars-the-year-in-trophy-homes-2bc35651?mod=LatestNewsRealEstate",
+        "https://www.wsj.com/lifestyle/travel/best-travel-destinations-vacation-2027-f360bb63?mod=rss_lifestyle",
+        "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?mod=rss_lifestyle"
       ]
     },
     {
       "outlet": "Better Homes & Gardens",
-      "count": 2,
+      "count": 5,
       "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 2
+        "HTTP 403 - Cloudflare bot wall": 5
       },
       "sample_urls": [
-        "https://www.bhg.com/what-to-do-old-pillows-11892069",
-        "https://www.bhg.com/ways-to-reuse-tea-bags-around-home-11953125"
+        "https://www.bhg.com/decor-mistakes-stressful-home-12004458",
+        "https://www.bhg.com/should-you-lower-heat-at-night-12379706",
+        "https://www.bhg.com/caring-for-poinsettias-12379709"
+      ]
+    },
+    {
+      "outlet": "Real Simple",
+      "count": 4,
+      "reasons": {
+        "HTTP 403 - Cloudflare bot wall": 4
+      },
+      "sample_urls": [
+        "https://www.realsimple.com/painting-projects-you-can-do-in-a-weekend-12371065",
+        "https://www.realsimple.com/lululemon-we-made-too-much-refresh-january-2027-12368565",
+        "https://www.realsimple.com/professional-organizer-home-storage-amazon-picks-january-2027-12425206"
+      ]
+    },
+    {
+      "outlet": "Apartment Therapy",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
+      },
+      "sample_urls": [
+        "https://www.apartmenttherapy.com/most-viewed-house-tour-of-2026-37707862?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
+      ]
+    },
+    {
+      "outlet": "New York Times",
+      "count": 1,
+      "reasons": {
+        "HTTP 403 - DataDome bot wall (JS/captcha challenge)": 1
+      },
+      "sample_urls": [
+        "https://www.nytimes.com/2027/01/02/realestate/homeowners-association-manager-stealing-funds.html"
       ]
     },
     {
@@ -82,26 +91,6 @@
       },
       "sample_urls": [
         "https://luxesource.com/gold-list/kristen-ekeland-interiors/"
-      ]
-    },
-    {
-      "outlet": "Real Simple",
-      "count": 1,
-      "reasons": {
-        "HTTP 403 - Cloudflare bot wall": 1
-      },
-      "sample_urls": [
-        "https://www.realsimple.com/design-mistakes-making-your-bathroom-look-dirty-12354000"
-      ]
-    },
-    {
-      "outlet": "Cubby",
-      "count": 1,
-      "reasons": {
-        "HTTP 403 - PerimeterX/HUMAN bot wall (JS/captcha challenge)": 1
-      },
-      "sample_urls": [
-        "https://www.cubbyathome.com/best-diaper-pails-80053700?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main"
       ]
     }
   ]
